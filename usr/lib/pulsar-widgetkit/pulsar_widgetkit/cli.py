@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """The `pulsar-widget` command."""
 
 from __future__ import annotations

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """Downloads: HTTPS only (plain http just for loopback, so a local test server works), strict size limits,
 no certificate-check switch, redirects may not downgrade to http."""
 

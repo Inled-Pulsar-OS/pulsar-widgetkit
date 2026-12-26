@@ -1,6 +1,6 @@
 # Manifest reference: `widget.json`
 
-Machine-readable form: [`schema/widget.schema.json`](../../schema/widget.schema.json). Add
+Machine-readable form: [`schema/widget.schema.json`](../schema/widget.schema.json). Add
 `"$schema": "https://inled.es/pulsar/widgetkit/widget.schema.json"` (or a relative path) for editor completion; the
 loader ignores it. The normative rules are in [spec-v2.md](spec-v2.md); this page is the friendly version. v1 widgets: see
 [migration.md](migration.md).

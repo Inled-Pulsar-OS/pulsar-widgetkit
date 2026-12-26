@@ -21,7 +21,7 @@ new major. A host MUST warn and continue on unknown top-level manifest fields; v
 (except `$schema` and `x-*`).
 
 *Implemented.* `widgetkitCore.js` (`apiCompatible`, `validateManifest`) and the Python port `core.py` run the same 108
-conformance cases (`tests/widgetkit/conformance/manifests.json`).
+conformance cases (`conformance/manifests.json` here; vendored as `tests/widgetkit/conformance/manifests.json` in Pulsar-Liquid-Glass).
 
 ## 2. Package
 

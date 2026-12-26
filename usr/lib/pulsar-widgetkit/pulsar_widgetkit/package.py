@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """Opening, validating and describing one widget package (a folder, a .pulsarwidget, or an installed id)."""
 
 from __future__ import annotations

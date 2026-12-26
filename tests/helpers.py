@@ -5,9 +5,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PKG_ROOT = HERE.parent
-REPO = PKG_ROOT.parent
 LIB = PKG_ROOT / "usr" / "lib" / "pulsar-widgetkit"
-LG = REPO / "Pulsar-Liquid-Glass"
 
 
 def setup_path():
@@ -18,7 +16,7 @@ def setup_path():
 
 
 def fixture_path(name):
-    return LG / "tests" / "widgetkit" / "conformance" / name
+    return PKG_ROOT / "conformance" / name
 
 
 import io

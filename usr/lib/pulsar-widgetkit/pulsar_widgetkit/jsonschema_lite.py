@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """A small JSON Schema (2020-12) validator, enough for the WidgetKit schemas, with no dependencies.
 
 Supported keywords: type, enum, const, pattern, minLength, maxLength, minimum, maximum, exclusiveMinimum,

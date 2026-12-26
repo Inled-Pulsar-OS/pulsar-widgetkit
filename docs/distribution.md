@@ -38,7 +38,7 @@ never the checks). It records consent for the permissions you approved.
 
 ## Catalogue format
 
-[`schema/index.schema.json`](../../schema/index.schema.json). Example:
+[`schema/index.schema.json`](../schema/index.schema.json). Example:
 
 ```json
 {

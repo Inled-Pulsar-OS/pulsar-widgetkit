@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """Static hints about a widget's code against its declared permissions and the performance rules.
 
 Heuristics on source text, not an analysis: they catch honest mistakes (forgot to declare `network`, blocking

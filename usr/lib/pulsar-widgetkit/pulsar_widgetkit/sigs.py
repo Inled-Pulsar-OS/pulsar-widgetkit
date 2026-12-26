@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """Optional detached signatures: gpg (.asc/.sig) and minisign (.minisig), both through their own command line.
 
 A signature never replaces the SHA-256 check: it adds "who published this" on top of "these are the bytes".

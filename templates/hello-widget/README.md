@@ -16,6 +16,6 @@ By hand: copy `org.example.hello` into `~/.local/share/pulsar-widgets/`, rename 
 id (the loader refuses a package whose folder differs from its id), and edit `widget.json`, `widget.js`, `icon.svg` and
 `locale/*.json`.
 
-Start with the [tutorial](../../docs/widgetkit/tutorial.md); the [manifest](../../docs/widgetkit/manifest.md) and
-[host API](../../docs/widgetkit/host-api.md) references list everything this template touches. The template itself is
+Start with the [tutorial](../../docs/tutorial.md); the [manifest](../../docs/manifest.md) and
+[host API](../../docs/host-api.md) references list everything this template touches. The template itself is
 CC0: do what you like with it.

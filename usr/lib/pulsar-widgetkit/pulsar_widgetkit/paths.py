@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """Where things live. Every location can be redirected with an environment variable (used by the tests)."""
 
 from __future__ import annotations

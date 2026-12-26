@@ -36,9 +36,9 @@ widget folder  --pulsar-widget pack-->  org.example.hello-1.0.0.pulsarwidget  (+
 * The **CLI** `pulsar-widget` (package `pulsar-widgetkit`, plain Python 3, no dependencies) creates, validates, packs,
   installs and updates widgets.
 * A **catalogue** is a static `index.json` anyone can host. There is no central store.
-* Manifest schemas: [`schema/widget.schema.json`](../../schema/widget.schema.json) and
-  [`schema/index.schema.json`](../../schema/index.schema.json).
-* Template to copy: [`templates/hello-widget`](../../templates/hello-widget). Real widget:
+* Manifest schemas: [`schema/widget.schema.json`](../schema/widget.schema.json) and
+  [`schema/index.schema.json`](../schema/index.schema.json).
+* Template to copy: [`templates/hello-widget`](../templates/hello-widget). Real widget:
   [`pulsar-widget-codexbar`](https://github.com/Inled-Pulsar-OS/PKG/tree/main/pulsar-widget-codexbar).
 
 ## What this is not
@@ -50,11 +50,16 @@ install or publish anything.
 ## Credits
 
 * Liquid Glass is a Pulsar OS port based on the open-source *Liquid Glass* GNOME Shell extension by Ryosuke Watanabe
-  (MIT licence); see the `LICENSE` and `NOTICE` files of this repository for the full terms and the font credits.
+  (MIT licence); see the `LICENSE` and `NOTICE` files of the Pulsar-Liquid-Glass repository for its terms and the font credits.
+  This repository (specification, schemas, template, `pulsar-widget`) is under MIT-INLED: see `LICENSE`.
 * The WidgetKit design (manifest, host API, consent, CLI, catalogue) was written for Pulsar OS by Inled Group.
 * JSON Schema is the draft 2020-12 standard; the CLI ships a tiny validator for the subset it needs
   (`jsonschema_lite.py`) so it needs no third-party package.
 * Archive hardening follows the well-known zip-slip and decompression-bomb advice (OWASP, CWE-22, CWE-409).
 * The widgets you install keep their own authors and licences; the CLI shows them before installing.
 
-Writing a normal application instead? See `pulsar-uikit/docs` in the PKG repository.
+Writing a normal application instead? See the `pulsar-uikit` repository (`docs/`).
+
+This repository is the source of truth for the specification, the schemas, the template, the conformance fixtures and
+the `pulsar-widget` CLI. The host that runs widgets lives in Pulsar-Liquid-Glass (desktop) and Pulsar-Notification-Center,
+which keep vendored copies of the schemas and fixtures (`scripts/export-to-liquid-glass.sh`).

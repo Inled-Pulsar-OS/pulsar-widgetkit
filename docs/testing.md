@@ -3,7 +3,8 @@
 ## Automated (no desktop, no gnome-shell)
 
 ```sh
-sh tests/widgetkit/run.sh          # from the Pulsar-Liquid-Glass folder
+sh tests/widgetkit/run.sh          # from the Pulsar-Liquid-Glass folder (host tests; it also runs the CLI tests)
+python3 -m unittest discover -s tests   # from this repository: the CLI, schemas and fixtures
 ```
 
 It runs, with XDG directories redirected to a temporary folder:
@@ -12,7 +13,7 @@ It runs, with XDG directories redirected to a temporary folder:
 2. `loader.gjs.test.js` (gjs): scanning, settings and storage stores, consent, the runtime for v1 and v2, failure
    isolation, `HostApi` (exec, readFile, symlinks, http against a loopback server, rate limits);
 3. `ui.mock.test.js` (gjs): the editor logic against mocks of St/Clutter/ModalDialog (it checks logic, not looks);
-4. the Python suite of `pulsar-widgetkit/tests` (`python3 -m unittest discover -s tests`): the Python port against the
+4. the Python suite of this repository's `tests/` (`python3 -m unittest discover -s tests`): the Python port against the
    same fixtures, schemas, archive hardening (zip-slip, symlinks, executables, bombs, sizes, ids), end-to-end CLI with a
    local catalogue, tampering, gpg signatures.
 

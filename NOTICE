@@ -1,0 +1,18 @@
+pulsar-widgetkit
+================
+
+Copyright (c) 2024-2026 Inled Group & Jaime Gonzalez Herraiz. Licensed under MIT-INLED (LICENSE, https://license.inled.es).
+
+Third-party material
+  None is bundled. The CLI uses only the Python standard library; `jsonschema_lite.py` is original code.
+
+Template
+  templates/hello-widget/org.example.hello (and its copy in usr/share/pulsar-widgetkit/templates) is released under
+  CC0 1.0 (see its LICENSE file): it is a starting point meant to be copied, and widget authors replace that licence
+  with their own. It is the only part of this repository not under MIT-INLED.
+
+Origin
+  The specification, schemas, template and conformance fixtures were authored in the Pulsar-Liquid-Glass repository
+  (docs/widgetkit/, schema/, templates/hello-widget/, tests/widgetkit/conformance/) and moved here with their history.
+  Pulsar-Liquid-Glass is a port based on the MIT-licensed Liquid Glass GNOME Shell extension (Ryosuke Watanabe); no
+  code from it is in this repository.

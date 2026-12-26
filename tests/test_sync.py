@@ -1,29 +1,29 @@
-"""The packaged copies match their authoritative sources, and the shipped examples are valid."""
+"""The packaged copies (usr/share) match their authoritative sources (schema/, templates/), and the shipped examples are valid."""
 import filecmp
 import json
 import unittest
 from pathlib import Path
 
-from helpers import LG, PKG_ROOT, REPO, TEMPLATE, setup_path
+from helpers import PKG_ROOT, TEMPLATE, setup_path
 
 setup_path()
 from pulsar_widgetkit import core, package  # noqa: E402
 
+REPO = PKG_ROOT.parent   # inside the PKG repository the sibling widgets (codexbar) sit next to this folder
 SHARE = PKG_ROOT / "usr" / "share" / "pulsar-widgetkit"
 
 
-@unittest.skipUnless(LG.is_dir(), "Pulsar-Liquid-Glass not next to this package")
 class Sync(unittest.TestCase):
     def test_schemas_are_identical(self):
         for name in ("widget.schema.json", "index.schema.json"):
-            self.assertTrue(filecmp.cmp(LG / "schema" / name, SHARE / "schema" / name, shallow=False),
-                            f"{name} differs: run pulsar-widgetkit/sync-from-liquid-glass.sh")
+            self.assertTrue(filecmp.cmp(PKG_ROOT / "schema" / name, SHARE / "schema" / name, shallow=False),
+                            f"{name} differs: run scripts/sync-share.sh")
 
     def test_template_is_identical(self):
-        cmp = filecmp.dircmp(LG / "templates" / "hello-widget" / "org.example.hello", TEMPLATE)
+        cmp = filecmp.dircmp(PKG_ROOT / "templates" / "hello-widget" / "org.example.hello", TEMPLATE)
 
         def walk(c):
-            self.assertEqual((c.left_only, c.right_only, c.diff_files), ([], [], []), "template differs: run sync-from-liquid-glass.sh")
+            self.assertEqual((c.left_only, c.right_only, c.diff_files), ([], [], []), "template differs: run scripts/sync-share.sh")
             for sub in c.subdirs.values():
                 walk(sub)
         walk(cmp)

@@ -10,7 +10,7 @@ from pulsar_widgetkit import core  # noqa: E402
 CASES = fixture_path("manifests.json")
 
 
-@unittest.skipUnless(CASES.is_file(), "Pulsar-Liquid-Glass fixtures not next to this package")
+@unittest.skipUnless(CASES.is_file(), "conformance fixtures missing")
 class Conformance(unittest.TestCase):
     def test_fixtures(self):
         data = json.loads(CASES.read_text(encoding="utf-8"))
@@ -22,16 +22,16 @@ class Conformance(unittest.TestCase):
                 self.assertEqual(sorted({e["path"] for e in res["errors"]}), c["errorPaths"])
 
 
-@unittest.skipUnless(CASES.is_file(), "Pulsar-Liquid-Glass fixtures not next to this package")
+@unittest.skipUnless(CASES.is_file(), "conformance fixtures missing")
 class SchemaAgreement(unittest.TestCase):
     """The published JSON Schema accepts what the loader accepts (v2 fixtures) and rejects broken ones."""
 
     @classmethod
     def setUpClass(cls):
-        from helpers import LG
+        from helpers import PKG_ROOT
         from pulsar_widgetkit import jsonschema_lite
         cls.lite = jsonschema_lite
-        cls.schema = json.loads((LG / "schema" / "widget.schema.json").read_text(encoding="utf-8"))
+        cls.schema = json.loads((PKG_ROOT / "schema" / "widget.schema.json").read_text(encoding="utf-8"))
         cls.cases = json.loads(CASES.read_text(encoding="utf-8"))["cases"]
 
     def test_schema_uses_only_supported_keywords(self):
@@ -60,6 +60,6 @@ class SchemaAgreement(unittest.TestCase):
                     self.assertTrue(errs, "the schema accepted an invalid manifest")
 
     def test_index_schema_is_valid_json_and_supported(self):
-        from helpers import LG
-        idx = json.loads((LG / "schema" / "index.schema.json").read_text(encoding="utf-8"))
+        from helpers import PKG_ROOT
+        idx = json.loads((PKG_ROOT / "schema" / "index.schema.json").read_text(encoding="utf-8"))
         self.assertEqual(self.lite.check_keywords(idx), [])

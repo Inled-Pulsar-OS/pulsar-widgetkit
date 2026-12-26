@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """Packing and safe unpacking of .pulsarwidget files (a zip with one top-level folder named like the widget id).
 
 Everything an untrusted archive can do wrong is rejected here, before a single byte is written to its destination:

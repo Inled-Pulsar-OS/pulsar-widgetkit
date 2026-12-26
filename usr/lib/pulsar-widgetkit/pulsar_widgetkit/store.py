@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-MIT-INLED
 """Per-user state of the CLI: what is installed, what the user consented to, per-widget settings, placement."""
 
 from __future__ import annotations
