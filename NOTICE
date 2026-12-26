@@ -11,6 +11,11 @@ Template
   CC0 1.0 (see its LICENSE file): it is a starting point meant to be copied, and widget authors replace that licence
   with their own. It is the only part of this repository not under MIT-INLED.
 
+Examples and documentation
+  examples/ (the eight example widgets) are released under CC0 1.0 like the template. The documentation under docs/ is
+  MIT-INLED. The glossary links open Google AI Mode (a Google service; not part of this project). The temperature
+  example reads weather data from Open-Meteo (https://open-meteo.com/, CC BY 4.0): it shows its name, as the licence asks.
+
 Origin
   The specification, schemas, template and conformance fixtures were authored in the Pulsar-Liquid-Glass repository
   (docs/widgetkit/ -> docs/, schema/, templates/hello-widget/, tests/widgetkit/conformance/) and moved here with their history.

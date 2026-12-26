@@ -1,0 +1,6 @@
+{
+  "name": "Battery", "noData": "No battery data", "noPermission": "Allow running programs in Edit Widget…",
+  "state-charging": "Charging", "state-discharging": "On battery", "state-fully-charged": "Fully charged",
+  "state-pending-charge": "Waiting to charge", "state-pending-discharge": "Waiting to discharge", "state-empty": "Empty",
+  "state-unknown": "Unknown"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Batería", "noData": "Sin datos de batería", "noPermission": "Permite ejecutar programas en Editar widget…",
+  "state-charging": "Cargando", "state-discharging": "Con batería", "state-fully-charged": "Carga completa",
+  "state-pending-charge": "Esperando para cargar", "state-pending-discharge": "Esperando para descargar", "state-empty": "Vacía",
+  "state-unknown": "Desconocido"
+}

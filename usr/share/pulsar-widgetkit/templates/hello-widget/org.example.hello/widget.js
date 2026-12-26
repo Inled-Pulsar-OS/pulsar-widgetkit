@@ -2,6 +2,9 @@
 //
 // The host (desktop or Notification Centre) draws the card, the glass and handles dragging. This file only
 // builds an actor, keeps it up to date and cleans up after itself. Reference: docs/host-api.md.
+//
+// New to this? Every line of this file is explained in docs/en/02-first-widget.md (Spanish: docs/es/02-first-widget.md),
+// and eight smaller widgets to learn from are in examples/.
 
 import Clutter from 'gi://Clutter';
 import GLib from 'gi://GLib';

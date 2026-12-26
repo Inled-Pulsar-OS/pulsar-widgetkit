@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "id": "org.example.sizes",
+  "name": { "en": "Adaptive card", "es": "Tarjeta adaptable" },
+  "description": {
+    "en": "Shows more or less information depending on the size you pick in Edit Widget.",
+    "es": "Muestra más o menos información según el tamaño que elijas en Editar widget."
+  },
+  "version": "1.0.0",
+  "author": "Inled Group",
+  "license": "CC0-1.0",
+  "entry": "widget.js",
+  "hosts": {
+    "desktop": { "size": [160, 160], "sizes": [[160, 160], [280, 150], [280, 280]] },
+    "nc": { "size": "full" }
+  },
+  "category": "clock",
+  "refreshInterval": 30,
+  "permissions": []
+}

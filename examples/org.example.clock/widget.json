@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "id": "org.example.clock",
+  "name": { "en": "Simple clock", "es": "Reloj sencillo" },
+  "description": {
+    "en": "The time in big letters. Your first widget that does something.",
+    "es": "La hora en letras grandes. Tu primer widget que hace algo."
+  },
+  "version": "1.0.0",
+  "author": "Inled Group",
+  "license": "CC0-1.0",
+  "entry": "widget.js",
+  "hosts": {
+    "desktop": { "size": [200, 140] },
+    "nc": { "size": "half" }
+  },
+  "category": "clock",
+  "refreshInterval": 15,
+  "permissions": []
+}

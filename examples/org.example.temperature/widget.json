@@ -1,0 +1,35 @@
+{
+  "apiVersion": 2,
+  "id": "org.example.temperature",
+  "name": { "en": "Temperature", "es": "Temperatura" },
+  "description": {
+    "en": "The current temperature at a place, from the free Open-Meteo service.",
+    "es": "La temperatura actual de un lugar, del servicio gratuito Open-Meteo."
+  },
+  "version": "1.0.0",
+  "author": "Inled Group",
+  "license": "CC0-1.0",
+  "entry": "widget.js",
+  "hosts": {
+    "desktop": { "size": [200, 140] },
+    "nc": { "size": "half" }
+  },
+  "category": "weather",
+  "refreshInterval": 900,
+  "permissions": ["network:api.open-meteo.com"],
+  "settings": [
+    {
+      "key": "place", "type": "text", "default": "Madrid", "maxLength": 30,
+      "label": { "en": "Place name", "es": "Nombre del lugar" },
+      "description": { "en": "Only a label. The position comes from the two numbers below.", "es": "Solo una etiqueta. La posición sale de los dos números de abajo." }
+    },
+    {
+      "key": "latitude", "type": "number", "min": -90, "max": 90, "step": 0.01, "default": 40.42,
+      "label": { "en": "Latitude", "es": "Latitud" }
+    },
+    {
+      "key": "longitude", "type": "number", "min": -180, "max": 180, "step": 0.01, "default": -3.7,
+      "label": { "en": "Longitude", "es": "Longitud" }
+    }
+  ]
+}

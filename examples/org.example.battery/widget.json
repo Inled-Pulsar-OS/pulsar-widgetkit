@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "id": "org.example.battery",
+  "name": { "en": "Battery", "es": "Batería" },
+  "description": {
+    "en": "Battery level and whether it is charging, read with the upower program.",
+    "es": "Nivel de batería y si se está cargando, leído con el programa upower."
+  },
+  "version": "1.0.0",
+  "author": "Inled Group",
+  "license": "CC0-1.0",
+  "entry": "widget.js",
+  "hosts": {
+    "desktop": { "size": [200, 140] },
+    "nc": { "size": "half" }
+  },
+  "category": "system",
+  "refreshInterval": 60,
+  "permissions": ["exec:upower"]
+}

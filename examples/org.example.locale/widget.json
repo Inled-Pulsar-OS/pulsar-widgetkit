@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "id": "org.example.locale",
+  "name": { "en": "Today", "es": "Hoy" },
+  "description": {
+    "en": "Today's date and how many days are left this year, written in the user's language.",
+    "es": "La fecha de hoy y cuántos días quedan de año, escrito en el idioma del usuario."
+  },
+  "version": "1.0.0",
+  "author": "Inled Group",
+  "license": "CC0-1.0",
+  "entry": "widget.js",
+  "hosts": {
+    "desktop": { "size": [220, 140] },
+    "nc": { "size": "half" }
+  },
+  "category": "calendar",
+  "refreshInterval": 600,
+  "permissions": []
+}

@@ -1,0 +1,54 @@
+{
+  "apiVersion": 2,
+  "id": "org.example.countdown",
+  "name": { "en": "Countdown", "es": "Cuenta atrás" },
+  "description": {
+    "en": "Days left until a date you choose. Everything is configurable from Edit Widget.",
+    "es": "Los días que faltan para una fecha que eliges. Todo se configura desde Editar widget."
+  },
+  "version": "1.0.0",
+  "author": "Inled Group",
+  "license": "CC0-1.0",
+  "entry": "widget.js",
+  "hosts": {
+    "desktop": { "size": [200, 140] },
+    "nc": { "size": "half" }
+  },
+  "category": "calendar",
+  "refreshInterval": 600,
+  "permissions": [],
+  "settings": [
+    {
+      "key": "title", "type": "text", "default": "", "maxLength": 30,
+      "label": { "en": "Title", "es": "Título" },
+      "description": { "en": "What are you counting down to?", "es": "¿Para qué cuentas los días?" },
+      "placeholder": { "en": "Holidays", "es": "Vacaciones" }
+    },
+    {
+      "key": "date", "type": "text", "default": "2027-01-01", "maxLength": 10,
+      "label": { "en": "Date (YYYY-MM-DD)", "es": "Fecha (AAAA-MM-DD)" },
+      "description": { "en": "For example 2027-06-30.", "es": "Por ejemplo 2027-06-30." },
+      "placeholder": { "en": "2027-06-30" }
+    },
+    {
+      "key": "unit", "type": "choice", "default": "days",
+      "label": { "en": "Show it in", "es": "Mostrarlo en" },
+      "options": [
+        { "value": "days", "label": { "en": "Days", "es": "Días" } },
+        { "value": "weeks", "label": { "en": "Weeks", "es": "Semanas" } }
+      ]
+    },
+    {
+      "key": "color", "type": "color", "default": "#ff9f0a",
+      "label": { "en": "Number colour", "es": "Color del número" }
+    },
+    {
+      "key": "scale", "type": "int", "min": 50, "max": 150, "step": 10, "default": 100,
+      "label": { "en": "Number size (%)", "es": "Tamaño del número (%)" }
+    },
+    {
+      "key": "showDate", "type": "bool", "default": true,
+      "label": { "en": "Show the date", "es": "Mostrar la fecha" }
+    }
+  ]
+}

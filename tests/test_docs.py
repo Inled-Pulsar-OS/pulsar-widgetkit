@@ -1,0 +1,111 @@
+"""The beginner guide, the glossary and the examples: they must keep telling the truth.
+
+Runs without a desktop. The gjs layer is skipped (with a message) when `gjs` is not installed.
+"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+import urllib.parse
+from pathlib import Path
+
+from helpers import PKG_ROOT, Sandbox, setup_path
+
+setup_path()
+from pulsar_widgetkit import package  # noqa: E402
+
+TOOLS = PKG_ROOT / "tools"
+EXAMPLES = sorted((PKG_ROOT / "examples").glob("org.example.*"))
+GLOSSARY = PKG_ROOT / "docs" / "glossary" / "terms.json"
+# The one warning allowed in the examples: asking to run a program is high risk, and the battery widget does exactly that.
+ALLOWED_WARNINGS = {"org.example.battery": ["declares high-risk permissions (exec:upower): users will be asked to confirm them"]}
+
+
+def run(*args, **kw):
+    return subprocess.run([sys.executable, *map(str, args)], capture_output=True, text=True, **kw)
+
+
+class Examples(Sandbox):
+    def test_there_are_eight(self):
+        self.assertEqual(len(EXAMPLES), 8, [e.name for e in EXAMPLES])
+
+    def test_every_example_validates(self):
+        for d in EXAMPLES:
+            with self.subTest(example=d.name):
+                rep = package.validate_folder(d, strict=True, check_name=True)
+                self.assertEqual(rep.errors, [])
+                self.assertEqual(rep.warnings, ALLOWED_WARNINGS.get(d.name, []))
+
+    def test_every_example_packs_and_installs(self):
+        for d in EXAMPLES:
+            with self.subTest(example=d.name):
+                out = self.tmp / "out"
+                rc, so, se = self.run_cli("pack", d, "-o", out)
+                self.assertEqual(rc, 0, se)
+                archive = out / f"{d.name}-1.0.0.pulsarwidget"
+                self.assertTrue(archive.is_file())
+                rc, so, se = self.run_cli("verify", archive)
+                self.assertEqual(rc, 0, se)
+                rc, so, se = self.run_cli("install", "-y", archive)
+                self.assertEqual(rc, 0, se)
+                self.assertTrue((self.user / d.name / "widget.js").is_file())
+
+    def test_examples_ask_only_for_what_they_use(self):
+        perms = {d.name: json.loads((d / "widget.json").read_text()).get("permissions", []) for d in EXAMPLES}
+        self.assertEqual({k: v for k, v in perms.items() if v},
+                         {"org.example.temperature": ["network:api.open-meteo.com"], "org.example.battery": ["exec:upower"]})
+
+    @unittest.skipUnless(shutil.which("gjs"), "gjs is not installed: the example logic tests were skipped")
+    def test_examples_logic_with_gjs(self):
+        with tempfile.TemporaryDirectory(prefix="pw-gjs-") as t:
+            env = dict(os.environ, XDG_DATA_HOME=f"{t}/data", XDG_CONFIG_HOME=f"{t}/config", XDG_STATE_HOME=f"{t}/state",
+                       XDG_CACHE_HOME=f"{t}/cache", HOME=f"{t}/home", LC_ALL="C", LANGUAGE="en")
+            for k in ("data", "config", "state", "cache", "home"):
+                os.makedirs(f"{t}/{k}")
+            r = subprocess.run(["gjs", "-m", str(PKG_ROOT / "examples" / "test" / "examples.test.js")], capture_output=True, text=True, env=env, timeout=120)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            self.assertIn("0 failed", r.stdout)
+
+
+class Glossary(unittest.TestCase):
+    def test_tool_check_passes(self):
+        r = run(TOOLS / "docs_glossary.py", "check", "--glossary", GLOSSARY, "--docs-dir", PKG_ROOT / "docs")
+        self.assertEqual(r.returncode, 0, r.stderr)
+
+    def test_data_file(self):
+        data = json.loads(GLOSSARY.read_text(encoding="utf-8"))
+        self.assertEqual(set(data["languages"]), {"es", "en"})
+        self.assertEqual(data["ai_url"], "https://www.google.com/search?udm=50&q=")
+        self.assertGreaterEqual(len(data["terms"]), 80)
+        for t in data["terms"]:
+            for lang in ("es", "en"):
+                self.assertTrue(t["name"][lang].strip() and t["short"][lang].strip(), t["id"])
+                prompt = t["prompt"][lang]
+                self.assertGreater(len(prompt), 60, t["id"])
+                # the link is the prompt, percent-encoded, and decodes back to it exactly
+                url = data["ai_url"] + urllib.parse.quote(prompt, safe="")
+                self.assertEqual(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)["q"][0], prompt)
+                self.assertNotIn(" ", url)
+
+    def test_prompts_are_in_the_language_of_the_page(self):
+        data = json.loads(GLOSSARY.read_text(encoding="utf-8"))
+        for t in data["terms"]:
+            self.assertTrue(t["prompt"]["es"].startswith("Explícame como a un principiante"), t["id"])
+            self.assertTrue(t["prompt"]["en"].startswith("Explain to me like I'm a beginner"), t["id"])
+
+    def test_generated_pages_exist(self):
+        for name in ("es/glossary.md", "en/glossary.md"):
+            self.assertTrue((PKG_ROOT / "docs" / name).read_text(encoding="utf-8").startswith("<!-- generated by docs_glossary.py"))
+
+
+class GuideMatchesCode(unittest.TestCase):
+    def test_docs_check(self):
+        r = run(TOOLS / "docs_check.py", PKG_ROOT)
+        self.assertEqual(r.returncode, 0, r.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "id": "org.example.counter",
+  "name": { "en": "Days together", "es": "Días juntos" },
+  "description": {
+    "en": "Counts the days since you first saw this widget and how many times it started. It remembers across restarts.",
+    "es": "Cuenta los días desde que viste este widget por primera vez y cuántas veces ha arrancado. Lo recuerda aunque reinicies."
+  },
+  "version": "1.0.0",
+  "author": "Inled Group",
+  "license": "CC0-1.0",
+  "entry": "widget.js",
+  "hosts": {
+    "desktop": { "size": [200, 140] },
+    "nc": { "size": "half" }
+  },
+  "category": "other",
+  "refreshInterval": 600,
+  "permissions": []
+}

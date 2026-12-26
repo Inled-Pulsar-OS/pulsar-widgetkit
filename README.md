@@ -4,7 +4,9 @@ WidgetKit is the widget format of the Pulsar OS desktop and Notification Center.
 
 | Path | What |
 |---|---|
-| `docs/` | the specification (`spec-v2.md`), manifest, permissions, host API, packaging, distribution, tutorial, FAQ |
+| `docs/` | the **beginner learning path** in Spanish and English (`docs/es/`, `docs/en/`), the glossary (`docs/glossary/terms.json`), and the reference pages and the normative specification (`spec-v2.md`) |
+| `examples/` | eight working example widgets (clock, greeting, counter, countdown, temperature, battery, sizes, locale) used by the guide, with `examples/check.sh` |
+| `tools/` | `docs_glossary.py`, `docs_autolink.py`, `docs_check.py`: glossary links, and checks that the guide matches the real code and CLI |
 | `schema/` | JSON Schemas of `widget.json` and of catalogue `index.json` |
 | `templates/hello-widget/` | the widget template `pulsar-widget init` copies |
 | `conformance/manifests.json` | the shared fixtures every implementation (JS host, Python CLI) must agree on |
@@ -37,7 +39,15 @@ python3 -m unittest discover -s tests        # CLI, schemas, fixtures and archiv
 scripts/sync-share.sh                        # after editing schema/ or templates/: refresh usr/share copies
 ```
 
-Start with [docs/README.md](docs/README.md) and the [tutorial](docs/tutorial.md).
+Start with [docs/README.md](docs/README.md). New to widgets? Follow the learning path: [English](docs/en/README.md) · [Español](docs/es/README.md).
+
+```sh
+examples/check.sh                            # validates, packs, installs (in a temp dir) and tests the 8 examples and the docs
+python3 tools/docs_glossary.py check --glossary docs/glossary/terms.json --docs-dir docs
+python3 tools/docs_check.py .                # the guide's code, commands and links against the real thing
+```
+
+`examples/check.sh` needs `gjs` for the logic tests (it says so when it is missing); nothing starts GNOME Shell or opens a window.
 
 ## Layout notes
 

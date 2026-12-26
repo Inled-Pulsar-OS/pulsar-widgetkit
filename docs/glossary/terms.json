@@ -1,0 +1,3151 @@
+{
+ "ai_url": "https://www.google.com/search?udm=50&q=",
+ "default_language": "en",
+ "languages": {
+  "es": {
+   "page": "es/glossary.md",
+   "title": "Glosario",
+   "intro": "Todas las palabras técnicas de la documentación de WidgetKit, por orden alfabético. Cada una tiene una definición corta y un enlace que abre **Google AI Mode** con una pregunta ya escrita para que te lo explique como a un principiante (necesitas un navegador y, según tu país, que AI Mode esté disponible; la definición corta de aquí funciona sin él).",
+   "ai_label": "Pídele a la IA que te lo explique",
+   "ai_title": "Explícamelo con la IA de Google (AI Mode)",
+   "see_also": "Mira también"
+  },
+  "en": {
+   "page": "en/glossary.md",
+   "title": "Glossary",
+   "intro": "Every technical word used in the WidgetKit documentation, in alphabetical order. Each has a short definition and a link that opens **Google AI Mode** with a ready-made question asking it to explain the word to a beginner (you need a browser and, depending on your country, AI Mode must be available; the short definition here works without it).",
+   "ai_label": "Ask the AI to explain it",
+   "ai_title": "Explain it with Google's AI (AI Mode)",
+   "see_also": "See also"
+  }
+ },
+ "terms": [
+  {
+   "id": "widget",
+   "name": {
+    "es": "widget",
+    "en": "widget"
+   },
+   "short": {
+    "es": "Una tarjeta pequeña del escritorio que muestra información viva (la hora, el tiempo, la batería) y se actualiza sola.",
+    "en": "A small card on your desktop that shows live information (the time, the weather, the battery) and updates itself."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un widget de escritorio y para qué sirve, con ejemplos como un reloj o el tiempo. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a desktop widget is and what it is for, with examples like a clock or the weather. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "widgetkit",
+    "host"
+   ],
+   "match": {
+    "es": [
+     "widgets?"
+    ],
+    "en": [
+     "widgets?"
+    ]
+   }
+  },
+  {
+   "id": "widgetkit",
+   "name": {
+    "es": "WidgetKit",
+    "en": "WidgetKit"
+   },
+   "short": {
+    "es": "El sistema de Pulsar OS para crear widgets: define el formato de la carpeta del widget, lo que puede hacer y cómo se instala.",
+    "en": "The Pulsar OS system for building widgets: it defines the widget folder format, what a widget can do and how it is installed."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un kit o sistema para crear widgets (WidgetKit de Pulsar OS) y qué problema resuelve. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a widget toolkit is (Pulsar OS WidgetKit) and what problem it solves. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "widget",
+    "manifest"
+   ],
+   "match": {
+    "es": [
+     "WidgetKit"
+    ],
+    "en": [
+     "WidgetKit"
+    ]
+   }
+  },
+  {
+   "id": "pulsar-os",
+   "name": {
+    "es": "Pulsar OS",
+    "en": "Pulsar OS"
+   },
+   "short": {
+    "es": "El sistema operativo basado en Linux y GNOME para el que se escriben estos widgets.",
+    "en": "The Linux and GNOME based operating system these widgets are written for."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un sistema operativo basado en Linux con escritorio GNOME, explicado sin tecnicismos. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a Linux operating system with a GNOME desktop is, explained without jargon. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "gnome-shell",
+    "linux"
+   ],
+   "match": {
+    "es": [
+     "Pulsar OS"
+    ],
+    "en": [
+     "Pulsar OS"
+    ]
+   }
+  },
+  {
+   "id": "linux",
+   "name": {
+    "es": "Linux",
+    "en": "Linux"
+   },
+   "short": {
+    "es": "Un sistema operativo libre (como Windows o macOS, pero abierto) sobre el que se construyen muchas distribuciones, entre ellas Pulsar OS.",
+    "en": "A free, open operating system (like Windows or macOS, but open) that many distributions, including Pulsar OS, are built on."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es Linux y qué es una distribución de Linux, para alguien que solo ha usado Windows o macOS. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what Linux and a Linux distribution are, for someone who has only used Windows or macOS. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "gnome-shell"
+   ],
+   "match": {
+    "es": [
+     "Linux"
+    ],
+    "en": [
+     "Linux"
+    ]
+   }
+  },
+  {
+   "id": "desktop",
+   "name": {
+    "es": "escritorio",
+    "en": "desktop"
+   },
+   "short": {
+    "es": "La pantalla principal de tu ordenador: el fondo, las ventanas, la barra de arriba y los widgets.",
+    "en": "The main screen of your computer: the background, the windows, the top bar and the widgets."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el escritorio de un sistema operativo y qué lo forma, con un ejemplo de GNOME. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the desktop of an operating system is and what it is made of, with a GNOME example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "gnome-shell"
+   ],
+   "match": {
+    "es": [
+     "escritorios?"
+    ],
+    "en": [
+     "desktops?"
+    ]
+   }
+  },
+  {
+   "id": "gnome-shell",
+   "name": {
+    "es": "GNOME Shell",
+    "en": "GNOME Shell"
+   },
+   "short": {
+    "es": "El programa que dibuja todo tu escritorio GNOME: la barra superior, las ventanas, las notificaciones. Los widgets de Pulsar corren dentro de él.",
+    "en": "The program that draws your whole GNOME desktop: the top bar, the windows, the notifications. Pulsar widgets run inside it."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es GNOME Shell en Linux, qué dibuja y qué significa que un widget corra dentro de él. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what GNOME Shell is on Linux, what it draws and what it means that a widget runs inside it. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "extension",
+    "host",
+    "main-loop"
+   ],
+   "match": {
+    "es": [
+     "GNOME Shell"
+    ],
+    "en": [
+     "GNOME Shell"
+    ]
+   }
+  },
+  {
+   "id": "extension",
+   "name": {
+    "es": "extensión",
+    "en": "extension"
+   },
+   "short": {
+    "es": "Un pequeño añadido que cambia o amplía lo que hace GNOME Shell. Un widget es parecido, pero mucho más acotado y fácil de escribir.",
+    "en": "A small add-on that changes or extends what GNOME Shell does. A widget is similar, but far more limited and easier to write."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una extensión de GNOME Shell y en qué se parece a un widget. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a GNOME Shell extension is and how it is like a widget. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "gnome-shell",
+    "widget"
+   ],
+   "match": {
+    "es": [
+     "extensi[oó]n(es)? de GNOME( Shell)?"
+    ],
+    "en": [
+     "GNOME( Shell)? extensions?"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "host",
+   "name": {
+    "es": "host (anfitrión)",
+    "en": "host"
+   },
+   "short": {
+    "es": "El programa del escritorio que ejecuta tu widget: dibuja la tarjeta, le da colores, tamaño y ajustes, y le avisa de lo que pasa. También es el nombre del objeto `host` que recibe tu código.",
+    "en": "The desktop program that runs your widget: it draws the card, gives it colours, size and settings, and tells it what happens. It is also the name of the `host` object your code receives."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué significa 'host' o anfitrión en programación, con la idea de un programa que ejecuta código de otros (plugins). Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what 'host' means in programming, as a program that runs other people's code (plugins). Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "gnome-shell",
+    "widget"
+   ],
+   "match": {
+    "es": [
+     "hosts?",
+     "anfitri[oó]n"
+    ],
+    "en": [
+     "(?<!can )(?<!to )(?<!web )(?<!will )(?<!you )hosts?(?!ed| on)"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "javascript",
+   "name": {
+    "es": "JavaScript",
+    "en": "JavaScript"
+   },
+   "short": {
+    "es": "Un lenguaje de programación muy extendido: el que usa casi toda la web y también los widgets y extensiones de GNOME.",
+    "en": "A very widespread programming language: the one almost the whole web uses, and also GNOME widgets and extensions."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es JavaScript y para qué sirve, explicado para alguien que nunca ha programado. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what JavaScript is and what it is for, explained for someone who has never programmed. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "gjs",
+    "module"
+   ],
+   "match": {
+    "es": [
+     "JavaScript"
+    ],
+    "en": [
+     "JavaScript"
+    ]
+   }
+  },
+  {
+   "id": "gjs",
+   "name": {
+    "es": "GJS",
+    "en": "GJS"
+   },
+   "short": {
+    "es": "La forma de usar JavaScript con las bibliotecas de GNOME (los `gi://…`). También es el programa `gjs` con el que se ejecutan scripts sin abrir el escritorio.",
+    "en": "The way of using JavaScript with GNOME's libraries (the `gi://…` imports). It is also the `gjs` program that runs scripts without opening the desktop."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es GJS, el JavaScript de GNOME, y en qué se diferencia del JavaScript de una página web. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what GJS, GNOME's JavaScript, is and how it differs from JavaScript on a web page. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "javascript",
+    "import"
+   ],
+   "match": {
+    "es": [
+     "GJS"
+    ],
+    "en": [
+     "GJS"
+    ]
+   }
+  },
+  {
+   "id": "module",
+   "name": {
+    "es": "módulo",
+    "en": "module"
+   },
+   "short": {
+    "es": "Un fichero de código que puede ofrecer cosas a otros ficheros con `export` y usar las de otros con `import`. Tu `widget.js` es un módulo.",
+    "en": "A code file that can offer things to other files with `export` and use theirs with `import`. Your `widget.js` is a module."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un módulo en JavaScript (import y export), con una analogía sencilla. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a module is in JavaScript (import and export), with a simple analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "import",
+    "javascript"
+   ],
+   "match": {
+    "es": [
+     "m[oó]dulos?"
+    ],
+    "en": [
+     "modules?"
+    ]
+   }
+  },
+  {
+   "id": "import",
+   "name": {
+    "es": "import",
+    "en": "import"
+   },
+   "short": {
+    "es": "La orden que trae una herramienta de otro sitio para poder usarla en tu fichero, por ejemplo `import St from 'gi://St'`.",
+    "en": "The statement that brings in a tool from elsewhere so you can use it in your file, for example `import St from 'gi://St'`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué hace la palabra import en JavaScript y para qué se usa, con un ejemplo muy simple. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the import keyword does in JavaScript and what it is for, with a very simple example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "module"
+   ],
+   "match": {
+    "es": [
+     "import(s|aci[oó]n)?"
+    ],
+    "en": [
+     "imports?"
+    ]
+   }
+  },
+  {
+   "id": "manifest",
+   "name": {
+    "es": "manifiesto",
+    "en": "manifest"
+   },
+   "short": {
+    "es": "El fichero `widget.json`: la ficha del widget. Dice cómo se llama, qué tamaño tiene, qué ajustes ofrece y qué permisos pide.",
+    "en": "The `widget.json` file: the widget's data sheet. It says what it is called, how big it is, which settings it offers and which permissions it asks for."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un manifiesto JSON y para qué sirve en una aplicación o plugin. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a JSON manifest is and what it is for in an application or plugin. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "json",
+    "schema"
+   ],
+   "match": {
+    "es": [
+     "manifiestos?"
+    ],
+    "en": [
+     "manifests?"
+    ]
+   }
+  },
+  {
+   "id": "json",
+   "name": {
+    "es": "JSON",
+    "en": "JSON"
+   },
+   "short": {
+    "es": "Una forma de escribir datos como texto: pares `\"nombre\": valor` entre llaves. Lo entienden las personas y los programas.",
+    "en": "A way of writing data as text: `\"name\": value` pairs between braces. People and programs can both read it."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el formato JSON y cómo se escribe, para alguien que nunca ha programado. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the JSON format is and how it is written, for someone who has never programmed. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "manifest",
+    "key-value",
+    "object"
+   ],
+   "match": {
+    "es": [
+     "JSON"
+    ],
+    "en": [
+     "JSON"
+    ]
+   }
+  },
+  {
+   "id": "schema",
+   "name": {
+    "es": "esquema",
+    "en": "schema"
+   },
+   "short": {
+    "es": "Un documento que describe qué forma debe tener otro: qué campos hay, de qué tipo y qué valores valen. Sirve para detectar errores y completar en el editor.",
+    "en": "A document that describes the shape another document must have: which fields exist, of which type and which values are valid. It helps catch errors and autocomplete in your editor."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un JSON Schema y para qué sirve validar un fichero JSON. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a JSON Schema is and why you validate a JSON file with it. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "json",
+    "manifest",
+    "validate"
+   ],
+   "match": {
+    "es": [
+     "esquemas?"
+    ],
+    "en": [
+     "schemas?"
+    ]
+   }
+  },
+  {
+   "id": "key-value",
+   "name": {
+    "es": "pares clave-valor",
+    "en": "key-value pairs"
+   },
+   "short": {
+    "es": "Datos guardados como una etiqueta (la clave) y su contenido (el valor), como una agenda: 'nombre' → 'Ana'.",
+    "en": "Data stored as a label (the key) and its content (the value), like an address book: 'name' → 'Ana'."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un almacén clave-valor y un par clave-valor, con una analogía cotidiana. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a key-value store and a key-value pair are, with an everyday analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "json",
+    "storage"
+   ],
+   "match": {
+    "es": [
+     "clave-valor",
+     "pares? clave"
+    ],
+    "en": [
+     "key-value"
+    ]
+   }
+  },
+  {
+   "id": "validate",
+   "name": {
+    "es": "validar",
+    "en": "validate"
+   },
+   "short": {
+    "es": "Comprobar que algo está bien escrito y cumple las reglas, antes de usarlo. `pulsar-widget validate` hace eso con tu widget.",
+    "en": "Checking that something is well written and follows the rules before using it. `pulsar-widget validate` does that for your widget."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué significa validar un fichero de configuración y por qué es útil hacerlo antes de ejecutar un programa. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what it means to validate a configuration file and why it is useful before running a program. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "schema",
+    "cli"
+   ],
+   "match": {
+    "es": [
+     "validar",
+     "validaci[oó]n"
+    ],
+    "en": [
+     "validate",
+     "validation"
+    ]
+   }
+  },
+  {
+   "id": "variable",
+   "name": {
+    "es": "variable",
+    "en": "variable"
+   },
+   "short": {
+    "es": "Una caja con nombre donde guardas un dato para usarlo luego. En JavaScript se crea con `let` (cambia) o `const` (no cambia).",
+    "en": "A named box where you keep a piece of data to use later. In JavaScript you make one with `let` (can change) or `const` (cannot)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una variable en programación y cuál es la diferencia entre let y const en JavaScript. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a variable is in programming and the difference between let and const in JavaScript. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "string",
+    "object"
+   ],
+   "match": {
+    "es": [
+     "variables?"
+    ],
+    "en": [
+     "variables?"
+    ]
+   }
+  },
+  {
+   "id": "function",
+   "name": {
+    "es": "función",
+    "en": "function"
+   },
+   "short": {
+    "es": "Un trozo de código con nombre que haces una vez y puedes usar muchas veces. Recibe datos, hace algo y a veces devuelve un resultado.",
+    "en": "A named piece of code you write once and can use many times. It takes data, does something and sometimes returns a result."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una función en programación, con una analogía de receta de cocina y un ejemplo en JavaScript. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a function is in programming, with a cooking-recipe analogy and a JavaScript example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "arrow-function",
+    "callback"
+   ],
+   "match": {
+    "es": [
+     "funci[oó]n(es)?"
+    ],
+    "en": [
+     "functions?"
+    ]
+   }
+  },
+  {
+   "id": "arrow-function",
+   "name": {
+    "es": "función flecha",
+    "en": "arrow function"
+   },
+   "short": {
+    "es": "La forma corta de escribir una función en JavaScript: `(x) => x + 1`. Muy usada para los avisos (callbacks).",
+    "en": "The short way to write a function in JavaScript: `(x) => x + 1`. Very common for callbacks."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una arrow function (función flecha) en JavaScript y en qué se diferencia de una función normal. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an arrow function is in JavaScript and how it differs from a normal function. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "function",
+    "callback"
+   ],
+   "match": {
+    "es": [
+     "funci[oó]n(es)? flecha",
+     "funciones? flecha"
+    ],
+    "en": [
+     "arrow functions?"
+    ]
+   }
+  },
+  {
+   "id": "callback",
+   "name": {
+    "es": "callback (aviso)",
+    "en": "callback"
+   },
+   "short": {
+    "es": "Una función que entregas a otro para que la llame más tarde, cuando pase algo. Es como dejar tu teléfono para que te avisen.",
+    "en": "A function you hand to someone else so they call it later, when something happens. Like leaving your phone number so they can call you back."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un callback en JavaScript, con una analogía cotidiana y un ejemplo muy sencillo. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a callback is in JavaScript, with an everyday analogy and a very simple example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "function",
+    "event",
+    "promise"
+   ],
+   "match": {
+    "es": [
+     "callbacks?"
+    ],
+    "en": [
+     "callbacks?"
+    ]
+   }
+  },
+  {
+   "id": "event",
+   "name": {
+    "es": "evento",
+    "en": "event"
+   },
+   "short": {
+    "es": "Algo que ocurre y de lo que un programa puede enterarse: el usuario cambia un ajuste, la tarjeta cambia de tamaño, el tema pasa a oscuro.",
+    "en": "Something that happens and a program can find out about: the user changes a setting, the card is resized, the theme turns dark."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un evento en programación y cómo se reacciona a un evento, con un ejemplo cotidiano. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an event is in programming and how a program reacts to one, with an everyday example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "callback"
+   ],
+   "match": {
+    "es": [
+     "eventos?"
+    ],
+    "en": [
+     "events?"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "object",
+   "name": {
+    "es": "objeto",
+    "en": "object"
+   },
+   "short": {
+    "es": "Un conjunto de datos y funciones agrupados bajo nombres: `{nombre: 'Ana', edad: 12}`. Casi todo en JavaScript es un objeto.",
+    "en": "A set of data and functions grouped under names: `{name: 'Ana', age: 12}`. Almost everything in JavaScript is an object."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un objeto en JavaScript, con una analogía de ficha o formulario. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an object is in JavaScript, with a form or index-card analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "array",
+    "json"
+   ],
+   "match": {
+    "es": [
+     "objetos?"
+    ],
+    "en": [
+     "objects?"
+    ]
+   }
+  },
+  {
+   "id": "array",
+   "name": {
+    "es": "lista (array)",
+    "en": "array (list)"
+   },
+   "short": {
+    "es": "Una lista ordenada de cosas: `[200, 140]`. Se cuenta desde 0: el primer elemento es el número 0.",
+    "en": "An ordered list of things: `[200, 140]`. Counting starts at 0: the first item is number 0."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un array o lista en JavaScript y por qué se empieza a contar desde cero. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an array (list) is in JavaScript and why counting starts at zero. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "object"
+   ],
+   "match": {
+    "es": [
+     "arrays?"
+    ],
+    "en": [
+     "arrays?"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "string",
+   "name": {
+    "es": "texto (string)",
+    "en": "string (text)"
+   },
+   "short": {
+    "es": "Un dato que es texto: una frase o una palabra entre comillas, como `'Hola'`. En programación se le llama string, 'cadena'.",
+    "en": "A piece of data that is text: a word or sentence in quotes, like `'Hello'`. Programmers call it a string."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un string o cadena de texto en programación y cómo se escribe en JavaScript. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a string (piece of text) is in programming and how you write one in JavaScript. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "template-literal",
+    "variable"
+   ],
+   "match": {
+    "es": [
+     "strings?",
+     "cadenas? de texto"
+    ],
+    "en": [
+     "strings?"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "template-literal",
+   "name": {
+    "es": "texto con huecos",
+    "en": "template literal"
+   },
+   "short": {
+    "es": "Un texto entre acentos graves donde `${algo}` se sustituye por su valor: `` `Hola ${nombre}` ``.",
+    "en": "A text between backticks where `${something}` is replaced by its value: `` `Hello ${name}` ``."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un template literal (plantilla de texto con backticks) en JavaScript, con ejemplos. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a template literal (backtick string with ${}) is in JavaScript, with examples. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "string"
+   ],
+   "match": {
+    "es": [
+     "texto con huecos",
+     "plantillas? de texto"
+    ],
+    "en": [
+     "template literals?"
+    ]
+   }
+  },
+  {
+   "id": "boolean",
+   "name": {
+    "es": "booleano",
+    "en": "boolean"
+   },
+   "short": {
+    "es": "Un dato que solo puede ser verdadero (`true`) o falso (`false`). Es lo que responde a preguntas de sí o no.",
+    "en": "A piece of data that can only be true (`true`) or false (`false`). It answers yes-or-no questions."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un booleano en programación (true y false) y para qué se usa en un if. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a boolean is in programming (true and false) and how it is used in an if. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "conditional"
+   ],
+   "match": {
+    "es": [
+     "booleanos?"
+    ],
+    "en": [
+     "booleans?"
+    ]
+   }
+  },
+  {
+   "id": "conditional",
+   "name": {
+    "es": "condicional (if)",
+    "en": "conditional (if)"
+   },
+   "short": {
+    "es": "Una instrucción que decide: 'si pasa esto, haz aquello; si no, haz otra cosa'. Se escribe con `if` / `else` o con `condición ? a : b`.",
+    "en": "An instruction that decides: 'if this is true, do that; otherwise do something else'. Written with `if` / `else` or with `condition ? a : b`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un condicional if/else en programación, con un ejemplo cotidiano y uno en JavaScript. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an if/else conditional is in programming, with an everyday example and a JavaScript one. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "boolean"
+   ],
+   "match": {
+    "es": [
+     "condicional(es)?"
+    ],
+    "en": [
+     "conditionals?"
+    ]
+   }
+  },
+  {
+   "id": "promise",
+   "name": {
+    "es": "promesa (Promise)",
+    "en": "promise"
+   },
+   "short": {
+    "es": "El resultado de algo que tardará: 'te prometo un dato más tarde'. Con `await` esperas ese dato sin bloquear el resto.",
+    "en": "The result of something that will take a while: 'I promise you a value later'. With `await` you wait for it without blocking everything else."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una Promise en JavaScript, con una analogía de pedir comida a domicilio. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a Promise is in JavaScript, with a food-delivery analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "async-await",
+    "callback"
+   ],
+   "match": {
+    "es": [
+     "promesas?(?! de seguridad)",
+     "Promises?"
+    ],
+    "en": [
+     "promises?(?! (that|you))",
+     "Promises?(?! (that|you))"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "async-await",
+   "name": {
+    "es": "async / await",
+    "en": "async / await"
+   },
+   "short": {
+    "es": "Palabras de JavaScript para esperar algo lento (internet, un programa) sin congelar nada: `await` espera dentro de una función `async`.",
+    "en": "JavaScript keywords for waiting on something slow (the internet, a program) without freezing anything: `await` waits inside an `async` function."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante cómo funcionan async y await en JavaScript, con una analogía y un ejemplo sencillo. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner how async and await work in JavaScript, with an analogy and a simple example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "promise",
+    "main-loop"
+   ],
+   "match": {
+    "es": [
+     "async\\s*/\\s*await",
+     "as[ií]ncron[oa]s?",
+     "await"
+    ],
+    "en": [
+     "async\\s*/\\s*await",
+     "asynchronous(ly)?",
+     "await"
+    ]
+   }
+  },
+  {
+   "id": "try-catch",
+   "name": {
+    "es": "try / catch",
+    "en": "try / catch"
+   },
+   "short": {
+    "es": "Una red de seguridad: 'intenta esto; si falla, haz esto otro'. Evita que un error pare el programa entero.",
+    "en": "A safety net: 'try this; if it fails, do that instead'. It stops one error from bringing the whole program down."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante cómo funciona try/catch/finally en JavaScript para manejar errores, con una analogía. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner how try/catch/finally works in JavaScript to handle errors, with an analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "promise",
+    "error"
+   ],
+   "match": {
+    "es": [
+     "try\\s*/\\s*catch"
+    ],
+    "en": [
+     "try\\s*/\\s*catch"
+    ]
+   }
+  },
+  {
+   "id": "regex",
+   "name": {
+    "es": "expresión regular",
+    "en": "regular expression"
+   },
+   "short": {
+    "es": "Una plantilla para reconocer texto: por ejemplo 'cuatro cifras, un guion, dos cifras'. Sirve para buscar o extraer trozos de un texto.",
+    "en": "A pattern for recognising text: for example 'four digits, a dash, two digits'. Used to search or pull pieces out of text."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una expresión regular (regex) y cómo leer una sencilla, con ejemplos para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a regular expression (regex) is and how to read a simple one, with beginner examples. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "string"
+   ],
+   "match": {
+    "es": [
+     "expresi[oó]n(es)? regular(es)?",
+     "regex"
+    ],
+    "en": [
+     "regular expressions?",
+     "regex"
+    ]
+   }
+  },
+  {
+   "id": "error",
+   "name": {
+    "es": "error y excepción",
+    "en": "error and exception"
+   },
+   "short": {
+    "es": "Cuando algo sale mal en el código, JavaScript 'lanza' un error. Si nadie lo recoge (con `try/catch`), esa parte del programa se detiene.",
+    "en": "When something goes wrong in code, JavaScript 'throws' an error. If nobody catches it (with `try/catch`), that part of the program stops."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un error o excepción en programación y cómo se lee un mensaje de error, para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an error or exception is in programming and how to read an error message, for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "try-catch",
+    "log"
+   ],
+   "match": {
+    "es": [
+     "errores?",
+     "excepci[oó]n(es)?"
+    ],
+    "en": [
+     "errors?",
+     "exceptions?"
+    ]
+   }
+  },
+  {
+   "id": "syntax-error",
+   "name": {
+    "es": "error de sintaxis",
+    "en": "syntax error"
+   },
+   "short": {
+    "es": "Un fallo al escribir el código: falta un paréntesis, una llave o una comilla. El programa ni siquiera puede empezar a leerlo.",
+    "en": "A mistake in how the code is written: a missing bracket, brace or quote. The program cannot even start reading it."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un SyntaxError en JavaScript y cómo encontrar un paréntesis o una llave que falta. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a SyntaxError is in JavaScript and how to find a missing bracket or brace. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "error"
+   ],
+   "match": {
+    "es": [
+     "SyntaxError",
+     "error de sintaxis"
+    ],
+    "en": [
+     "SyntaxError",
+     "syntax error"
+    ]
+   }
+  },
+  {
+   "id": "pure-function",
+   "name": {
+    "es": "función pura",
+    "en": "pure function"
+   },
+   "short": {
+    "es": "Una función que, con las mismas entradas, da siempre el mismo resultado y no toca nada fuera de ella. Es fácil de probar.",
+    "en": "A function that always gives the same result for the same inputs and touches nothing outside itself. Easy to test."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una función pura en programación y por qué es fácil de probar. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a pure function is in programming and why it is easy to test. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "function",
+    "unit-test"
+   ],
+   "match": {
+    "es": [
+     "funci[oó]n pura",
+     "funciones puras"
+    ],
+    "en": [
+     "pure functions?"
+    ]
+   }
+  },
+  {
+   "id": "unit-test",
+   "name": {
+    "es": "prueba automática",
+    "en": "automated test"
+   },
+   "short": {
+    "es": "Un programa pequeño que comprueba que otro trozo de código da el resultado esperado. Se ejecuta solo y avisa si algo se rompe.",
+    "en": "A small program that checks that another piece of code gives the expected result. It runs by itself and tells you if something breaks."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una prueba automática o test unitario en programación y por qué se escriben. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an automated (unit) test is in programming and why people write them. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "pure-function",
+    "mock"
+   ],
+   "match": {
+    "es": [
+     "pruebas? (autom[aá]ticas?|unitarias?)",
+     "tests?"
+    ],
+    "en": [
+     "(automated |unit )?tests?"
+    ]
+   }
+  },
+  {
+   "id": "mock",
+   "name": {
+    "es": "simulacro (mock)",
+    "en": "mock (stand-in)"
+   },
+   "short": {
+    "es": "Una pieza falsa que imita a la real para poder probar sin ella. Aquí, un 'host' de mentira para probar los widgets sin abrir el escritorio.",
+    "en": "A fake piece that imitates the real one so you can test without it. Here, a pretend 'host' to test widgets without opening the desktop."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un mock o doble de pruebas en programación, con una analogía de maniquí de prácticas. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a mock (test double) is in programming, with a practice-dummy analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "unit-test"
+   ],
+   "match": {
+    "es": [
+     "mocks?",
+     "simulacros?",
+     "falsos?"
+    ],
+    "en": [
+     "mocks?",
+     "stand-ins?",
+     "fake host"
+    ]
+   }
+  },
+  {
+   "id": "log",
+   "name": {
+    "es": "registro (log)",
+    "en": "log"
+   },
+   "short": {
+    "es": "El diario donde un programa anota lo que hace y lo que falla. En Linux se lee con `journalctl`.",
+    "en": "The diary where a program writes down what it does and what fails. On Linux you read it with `journalctl`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un registro o log en programación y cómo se usa para encontrar errores. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a log is in programming and how it is used to find errors. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "journal",
+    "error"
+   ],
+   "match": {
+    "es": [
+     "logs?"
+    ],
+    "en": [
+     "logs?",
+     "journal"
+    ]
+   }
+  },
+  {
+   "id": "journal",
+   "name": {
+    "es": "journalctl (el registro del sistema)",
+    "en": "journalctl (the system log)"
+   },
+   "short": {
+    "es": "La herramienta de Linux que lee el registro del sistema (el 'journal'), donde GNOME Shell y los widgets escriben sus mensajes.",
+    "en": "The Linux tool that reads the system log (the 'journal') where GNOME Shell and widgets write their messages."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es journalctl en Linux y cómo se usa para leer errores de un programa, con ejemplos sencillos. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what journalctl is on Linux and how to use it to read a program's errors, with simple examples. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "log",
+    "terminal"
+   ],
+   "match": {
+    "es": [
+     "journalctl",
+     "journal"
+    ],
+    "en": [
+     "journalctl",
+     "journal"
+    ]
+   }
+  },
+  {
+   "id": "actor",
+   "name": {
+    "es": "actor",
+    "en": "actor"
+   },
+   "short": {
+    "es": "Cualquier elemento visual que se dibuja: un texto, una caja, una imagen. Un widget construye un árbol de actores, como piezas de Lego que se encajan.",
+    "en": "Any visual element that gets drawn: a piece of text, a box, an image. A widget builds a tree of actors, like Lego bricks that snap together."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un actor en Clutter y GNOME Shell, con una analogía de piezas de Lego. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an actor is in Clutter and GNOME Shell, with a Lego-bricks analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "clutter",
+    "label",
+    "box-layout"
+   ],
+   "match": {
+    "es": [
+     "actor(es)?"
+    ],
+    "en": [
+     "actors?"
+    ]
+   }
+  },
+  {
+   "id": "clutter",
+   "name": {
+    "es": "Clutter",
+    "en": "Clutter"
+   },
+   "short": {
+    "es": "La biblioteca de GNOME que dibuja y anima elementos en pantalla. Los widgets usan sus nombres (`Clutter.ActorAlign`, etc.) para colocar cosas.",
+    "en": "The GNOME library that draws and animates things on screen. Widgets use its names (`Clutter.ActorAlign`, etc.) to place things."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es Clutter en GNOME y qué hace, explicado a un principiante. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what Clutter is in GNOME and what it does, explained to a beginner. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "st-toolkit",
+    "actor"
+   ],
+   "match": {
+    "es": [
+     "Clutter"
+    ],
+    "en": [
+     "Clutter"
+    ]
+   }
+  },
+  {
+   "id": "st-toolkit",
+   "name": {
+    "es": "St (Shell Toolkit)",
+    "en": "St (Shell Toolkit)"
+   },
+   "short": {
+    "es": "La biblioteca de elementos visuales de GNOME Shell: etiquetas (`St.Label`), cajas (`St.BoxLayout`), botones. Se estiliza con CSS.",
+    "en": "GNOME Shell's library of visual elements: labels (`St.Label`), boxes (`St.BoxLayout`), buttons. Styled with CSS."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es St, el Shell Toolkit de GNOME Shell, y qué elementos ofrece (St.Label, St.BoxLayout). Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what St, the GNOME Shell Toolkit, is and which elements it offers (St.Label, St.BoxLayout). Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "clutter",
+    "css-style"
+   ],
+   "match": {
+    "es": [
+     "St\\b",
+     "Shell Toolkit"
+    ],
+    "en": [
+     "St\\b",
+     "Shell Toolkit"
+    ]
+   }
+  },
+  {
+   "id": "label",
+   "name": {
+    "es": "etiqueta (St.Label)",
+    "en": "label (St.Label)"
+   },
+   "short": {
+    "es": "El actor más sencillo: muestra un texto. Cambias su `text` y la pantalla se actualiza.",
+    "en": "The simplest actor: it shows text. Change its `text` and the screen updates."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una etiqueta de texto (label) en una interfaz gráfica y cómo se cambia su texto. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a text label is in a graphical interface and how you change its text. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "actor",
+    "box-layout"
+   ],
+   "match": {
+    "es": [
+     "etiquetas? de texto",
+     "St\\.Label"
+    ],
+    "en": [
+     "labels?"
+    ]
+   }
+  },
+  {
+   "id": "box-layout",
+   "name": {
+    "es": "caja (St.BoxLayout)",
+    "en": "box (St.BoxLayout)"
+   },
+   "short": {
+    "es": "Un actor que contiene a otros y los coloca en fila o en columna, uno al lado o debajo del otro.",
+    "en": "An actor that holds other actors and lays them out in a row or a column, side by side or one under the other."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un BoxLayout en interfaces gráficas y cómo coloca sus hijos en fila o en columna. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a BoxLayout is in graphical interfaces and how it lays out its children in a row or column. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "actor",
+    "label"
+   ],
+   "match": {
+    "es": [
+     "BoxLayout"
+    ],
+    "en": [
+     "BoxLayout"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "css-style",
+   "name": {
+    "es": "CSS (estilos)",
+    "en": "CSS (styles)"
+   },
+   "short": {
+    "es": "El lenguaje de la web para dar color, tamaño y espaciado: `color: white; font-size: 20px;`. Los actores de St aceptan CSS en su propiedad `style`.",
+    "en": "The web's language for colour, size and spacing: `color: white; font-size: 20px;`. St actors accept CSS in their `style` property."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es CSS y cómo se escribe una regla sencilla (color, font-size), para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what CSS is and how to write a simple rule (color, font-size), for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "st-toolkit"
+   ],
+   "match": {
+    "es": [
+     "CSS",
+     "estilos?"
+    ],
+    "en": [
+     "CSS",
+     "styles?"
+    ]
+   }
+  },
+  {
+   "id": "pixel",
+   "name": {
+    "es": "píxel",
+    "en": "pixel"
+   },
+   "short": {
+    "es": "Un puntito de la pantalla; las medidas de los widgets se dan en píxeles (lógicos: el sistema los ajusta en pantallas muy nítidas).",
+    "en": "A tiny dot of the screen; widget sizes are given in pixels (logical ones: the system scales them on very sharp screens)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un píxel y qué son los píxeles lógicos frente a los físicos en pantallas HiDPI. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a pixel is and what logical pixels are compared with physical ones on HiDPI screens. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "desktop"
+   ],
+   "match": {
+    "es": [
+     "p[ií]xel(es)?"
+    ],
+    "en": [
+     "pixels?"
+    ]
+   }
+  },
+  {
+   "id": "theme",
+   "name": {
+    "es": "tema",
+    "en": "theme"
+   },
+   "short": {
+    "es": "El conjunto de colores del escritorio ahora mismo (claro u oscuro, color de acento). El widget los pide con `host.theme` y no inventa los suyos.",
+    "en": "The desktop's current set of colours (light or dark, accent colour). The widget asks for them with `host.theme` instead of inventing its own."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un tema de escritorio (claro, oscuro, color de acento) y por qué un programa debe respetarlo. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a desktop theme (light, dark, accent colour) is and why a program should respect it. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "dark-mode",
+    "accent-color"
+   ],
+   "match": {
+    "es": [
+     "tema"
+    ],
+    "en": [
+     "theme"
+    ]
+   }
+  },
+  {
+   "id": "dark-mode",
+   "name": {
+    "es": "modo oscuro",
+    "en": "dark mode"
+   },
+   "short": {
+    "es": "Un aspecto del escritorio con fondos oscuros y texto claro. Un buen widget se ve bien tanto en modo claro como en oscuro.",
+    "en": "A look of the desktop with dark backgrounds and light text. A good widget looks right in both light and dark mode."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el modo oscuro y por qué las aplicaciones deben adaptarse al tema claro u oscuro. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what dark mode is and why apps should adapt to the light or dark theme. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "theme"
+   ],
+   "match": {
+    "es": [
+     "modo oscuro",
+     "oscuro"
+    ],
+    "en": [
+     "dark mode",
+     "dark"
+    ]
+   }
+  },
+  {
+   "id": "accent-color",
+   "name": {
+    "es": "color de acento",
+    "en": "accent colour"
+   },
+   "short": {
+    "es": "El color de énfasis que elige el sistema (botones, resaltados). Los widgets lo usan para destacar un número o un detalle.",
+    "en": "The emphasis colour the system picks (buttons, highlights). Widgets use it to stand out a number or detail."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el color de acento de un sistema operativo y para qué lo usan las aplicaciones. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an operating system's accent colour is and what apps use it for. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "theme"
+   ],
+   "match": {
+    "es": [
+     "color de acento"
+    ],
+    "en": [
+     "accent colou?r"
+    ]
+   }
+  },
+  {
+   "id": "accessible-name",
+   "name": {
+    "es": "nombre accesible",
+    "en": "accessible name"
+   },
+   "short": {
+    "es": "El texto que lee en voz alta un lector de pantalla al llegar a un elemento. En un actor se pone en `accessible_name`.",
+    "en": "The text a screen reader says aloud when it reaches an element. On an actor you set it in `accessible_name`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el nombre accesible de un elemento en accesibilidad y cómo lo usan los lectores de pantalla. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the accessible name of an element is in accessibility and how screen readers use it. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "screen-reader",
+    "accessibility"
+   ],
+   "match": {
+    "es": [
+     "nombre accesible"
+    ],
+    "en": [
+     "accessible name"
+    ]
+   }
+  },
+  {
+   "id": "screen-reader",
+   "name": {
+    "es": "lector de pantalla",
+    "en": "screen reader"
+   },
+   "short": {
+    "es": "Un programa que lee en voz alta lo que hay en pantalla, usado por personas ciegas o con poca visión.",
+    "en": "A program that reads aloud what is on screen, used by blind and low-vision people."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un lector de pantalla (como Orca en Linux) y cómo lo usan las personas ciegas. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a screen reader (like Orca on Linux) is and how blind people use it. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "accessible-name",
+    "accessibility"
+   ],
+   "match": {
+    "es": [
+     "lectores? de pantalla"
+    ],
+    "en": [
+     "screen readers?"
+    ]
+   }
+  },
+  {
+   "id": "accessibility",
+   "name": {
+    "es": "accesibilidad",
+    "en": "accessibility"
+   },
+   "short": {
+    "es": "Hacer que algo lo pueda usar cualquier persona: con poca visión, sin distinguir colores, con lector de pantalla o con sensibilidad al movimiento.",
+    "en": "Making something usable by anyone: low vision, colour blindness, screen readers, or sensitivity to motion."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es la accesibilidad en software y qué hace falta para que una aplicación sea accesible. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what accessibility means in software and what an app needs to be accessible. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "screen-reader",
+    "accessible-name"
+   ],
+   "match": {
+    "es": [
+     "accesibilidad",
+     "accesible"
+    ],
+    "en": [
+     "accessibility",
+     "accessible"
+    ]
+   }
+  },
+  {
+   "id": "resize",
+   "name": {
+    "es": "cambio de tamaño (onResize)",
+    "en": "resize (onResize)"
+   },
+   "short": {
+    "es": "El aviso que recibe tu widget cuando su tarjeta cambia de tamaño, por ejemplo porque el usuario eligió otro tamaño.",
+    "en": "The notice your widget gets when its card changes size, for example because the user picked another size."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué significa responder al cambio de tamaño de una ventana o tarjeta en una interfaz, con un ejemplo de diseño adaptable. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what it means to respond to a window or card being resized in an interface, with an adaptive layout example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "event",
+    "callback"
+   ],
+   "match": {
+    "es": [
+     "onResize",
+     "cambio de tama[nñ]o"
+    ],
+    "en": [
+     "onResize",
+     "resiz(e|ed|ing)"
+    ]
+   }
+  },
+  {
+   "id": "refresh",
+   "name": {
+    "es": "refresh (actualizar)",
+    "en": "refresh"
+   },
+   "short": {
+    "es": "La función de tu widget que el host llama cada cierto tiempo (`refreshInterval`) para que ponga los datos al día.",
+    "en": "The function of your widget that the host calls every so often (`refreshInterval`) so it can bring its data up to date."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es refrescar o actualizar periódicamente los datos de un widget y cada cuánto conviene hacerlo. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what periodically refreshing a widget's data means and how often it makes sense to do it. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "lifecycle",
+    "timer"
+   ],
+   "match": {
+    "es": [
+     "refresh"
+    ],
+    "en": [
+     "refresh"
+    ]
+   }
+  },
+  {
+   "id": "lifecycle",
+   "name": {
+    "es": "ciclo de vida",
+    "en": "lifecycle"
+   },
+   "short": {
+    "es": "La historia de un widget: se descubre, se crea (`create`), se actualiza (`refresh`) y se destruye (`destroy`).",
+    "en": "A widget's story: it is discovered, created (`create`), refreshed (`refresh`) and destroyed (`destroy`)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el ciclo de vida de un componente de software (crear, actualizar, destruir), con una analogía. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the lifecycle of a software component (create, update, destroy) is, with an analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "refresh",
+    "host"
+   ],
+   "match": {
+    "es": [
+     "ciclo de vida"
+    ],
+    "en": [
+     "lifecycle"
+    ]
+   }
+  },
+  {
+   "id": "timer",
+   "name": {
+    "es": "temporizador",
+    "en": "timer"
+   },
+   "short": {
+    "es": "Algo que hace que se ejecute una función dentro de un tiempo (una vez) o cada cierto tiempo (repetido).",
+    "en": "Something that makes a function run after a delay (once) or every so often (repeating)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un temporizador en programación y qué diferencia hay entre uno que se repite y uno que se ejecuta una vez. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a timer is in programming and the difference between a repeating one and a one-shot one. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "main-loop",
+    "refresh"
+   ],
+   "match": {
+    "es": [
+     "temporizadores?"
+    ],
+    "en": [
+     "timers?"
+    ]
+   }
+  },
+  {
+   "id": "main-loop",
+   "name": {
+    "es": "bucle principal",
+    "en": "main loop"
+   },
+   "short": {
+    "es": "La única cola donde GNOME Shell hace todo su trabajo, de uno en uno. Si tu código tarda, todo lo demás espera, y el escritorio se congela.",
+    "en": "The single queue where GNOME Shell does all its work, one thing at a time. If your code is slow, everything else waits and the desktop freezes."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el bucle principal (main loop o event loop) en una aplicación gráfica y por qué no se debe bloquear. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the main loop (event loop) is in a graphical app and why you must not block it. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "async-await",
+    "gnome-shell",
+    "timer"
+   ],
+   "match": {
+    "es": [
+     "bucle principal"
+    ],
+    "en": [
+     "main loop",
+     "event loop"
+    ]
+   }
+  },
+  {
+   "id": "storage",
+   "name": {
+    "es": "almacenamiento (host.storage)",
+    "en": "storage (host.storage)"
+   },
+   "short": {
+    "es": "Un cajón privado de tu widget, guardado en disco, donde dejas datos que deben sobrevivir a un reinicio. No es para elecciones del usuario (eso son ajustes).",
+    "en": "A private drawer for your widget, kept on disk, for data that must survive a restart. Not for user choices (those are settings)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un almacenamiento local clave-valor persistente para una aplicación y en qué se diferencia de los ajustes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what persistent local key-value storage is for an app and how it differs from settings. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "settings",
+    "key-value"
+   ],
+   "match": {
+    "es": [
+     "almacenamiento",
+     "`host.storage`"
+    ],
+    "en": [
+     "storage"
+    ]
+   }
+  },
+  {
+   "id": "settings",
+   "name": {
+    "es": "ajustes",
+    "en": "settings"
+   },
+   "short": {
+    "es": "Lo que el usuario puede cambiar en 'Editar widget…'. Los declaras en el manifiesto y el host dibuja los controles y guarda los valores.",
+    "en": "What the user can change in 'Edit Widget…'. You declare them in the manifest and the host draws the controls and stores the values."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué son los ajustes o preferencias de una aplicación y cómo se declaran de forma declarativa. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an app's settings or preferences are and how they are declared declaratively. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "storage",
+    "default-value"
+   ],
+   "match": {
+    "es": [
+     "ajustes"
+    ],
+    "en": [
+     "settings"
+    ]
+   }
+  },
+  {
+   "id": "default-value",
+   "name": {
+    "es": "valor por defecto",
+    "en": "default value"
+   },
+   "short": {
+    "es": "El valor que se usa mientras el usuario no cambie nada. Debe ser válido y dejar el widget funcionando sin tocar nada.",
+    "en": "The value used until the user changes something. It must be valid and let the widget work without touching anything."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un valor por defecto en la configuración de un programa y por qué es importante elegir uno bueno. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a default value is in a program's configuration and why choosing a good one matters. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "settings"
+   ],
+   "match": {
+    "es": [
+     "valor(es)? por defecto",
+     "por defecto"
+    ],
+    "en": [
+     "default values?",
+     "defaults?"
+    ]
+   }
+  },
+  {
+   "id": "locale",
+   "name": {
+    "es": "idioma / configuración regional (locale)",
+    "en": "locale"
+   },
+   "short": {
+    "es": "El idioma y las costumbres de una persona: cómo se escriben las fechas, los números, la hora. Se escribe como `es`, `en`, `pt_BR`.",
+    "en": "A person's language and customs: how dates, numbers and times are written. Written like `es`, `en`, `pt_BR`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un locale (configuración regional) en informática y qué cambia entre es_ES y en_US. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a locale is in computing and what changes between es_ES and en_US. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "i18n",
+    "l10n"
+   ],
+   "match": {
+    "es": [
+     "locale"
+    ],
+    "en": [
+     "locale"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "i18n",
+   "name": {
+    "es": "internacionalización (i18n)",
+    "en": "internationalization (i18n)"
+   },
+   "short": {
+    "es": "Preparar un programa para poder traducirlo: no escribir los textos dentro del código, sino sacarlos a ficheros de idioma. ('i18n' = i + 18 letras + n).",
+    "en": "Preparing a program so it can be translated: not writing the texts inside the code, but moving them to language files. ('i18n' = i + 18 letters + n)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es la internacionalización (i18n) de un software y cómo se separan los textos del código. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what internationalization (i18n) of software is and how texts are separated from code. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "l10n",
+    "translation"
+   ],
+   "match": {
+    "es": [
+     "i18n",
+     "internacionalizaci[oó]n",
+     "internacionalizar"
+    ],
+    "en": [
+     "i18n",
+     "internationali[sz]ation"
+    ]
+   }
+  },
+  {
+   "id": "l10n",
+   "name": {
+    "es": "localización (l10n)",
+    "en": "localization (l10n)"
+   },
+   "short": {
+    "es": "Hacer de verdad las traducciones y adaptar fechas, números y formatos a cada idioma. ('l10n' = l + 10 letras + n).",
+    "en": "Actually doing the translations and adapting dates, numbers and formats to each language. ('l10n' = l + 10 letters + n)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es la localización (l10n) de software y en qué se diferencia de la internacionalización. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what software localization (l10n) is and how it differs from internationalization. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "i18n",
+    "translation"
+   ],
+   "match": {
+    "es": [
+     "localizaci[oó]n",
+     "localizar"
+    ],
+    "en": [
+     "localisation",
+     "localization",
+     "localise",
+     "localize"
+    ]
+   }
+  },
+  {
+   "id": "translation",
+   "name": {
+    "es": "traducción de textos (host.tr)",
+    "en": "translation (host.tr)"
+   },
+   "short": {
+    "es": "Buscar un texto por su clave en el fichero del idioma del usuario (`locale/es.json`) y usar un texto de respaldo si falta.",
+    "en": "Looking a text up by its key in the user's language file (`locale/es.json`) and using a fallback if it is missing."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante cómo se traducen los textos de un programa con ficheros de idioma y claves, con un ejemplo en JSON. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner how a program's texts are translated with language files and keys, with a JSON example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "i18n",
+    "locale"
+   ],
+   "match": {
+    "es": [
+     "traducci[oó]n(es)?",
+     "traducibles?",
+     "traducir"
+    ],
+    "en": [
+     "translations?",
+     "translatable",
+     "translate"
+    ]
+   }
+  },
+  {
+   "id": "plural",
+   "name": {
+    "es": "plural",
+    "en": "plural"
+   },
+   "short": {
+    "es": "Cada idioma cambia las frases según la cantidad ('1 día', '2 días'); algunos tienen más de dos formas. `Intl.PluralRules` dice cuál toca.",
+    "en": "Each language changes sentences by quantity ('1 day', '2 days'); some have more than two forms. `Intl.PluralRules` tells you which one applies."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante cómo se manejan los plurales en la traducción de software y por qué hay idiomas con más de dos formas. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner how plurals are handled in software translation and why some languages have more than two forms. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "translation"
+   ],
+   "match": {
+    "es": [
+     "plurales?"
+    ],
+    "en": [
+     "plurals?"
+    ]
+   }
+  },
+  {
+   "id": "permission",
+   "name": {
+    "es": "permiso",
+    "en": "permission"
+   },
+   "short": {
+    "es": "Algo que el widget declara que necesita (red, ejecutar un programa, leer ficheros) y que el usuario acepta o no. Es un aviso honesto, no una cerradura.",
+    "en": "Something the widget declares it needs (network, running a program, reading files) and the user accepts or not. An honest notice, not a lock."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un permiso en una aplicación o plugin y qué significa declarar permisos y pedir consentimiento. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a permission is in an app or plugin and what declaring permissions and asking for consent means. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "consent",
+    "trusted-code",
+    "sandbox"
+   ],
+   "match": {
+    "es": [
+     "permisos?"
+    ],
+    "en": [
+     "permissions?"
+    ]
+   }
+  },
+  {
+   "id": "consent",
+   "name": {
+    "es": "consentimiento",
+    "en": "consent"
+   },
+   "short": {
+    "es": "Que el usuario diga 'sí' a los permisos de un widget. `pulsar-widget install` y 'Editar widget…' se lo preguntan y lo guardan.",
+    "en": "The user saying 'yes' to a widget's permissions. `pulsar-widget install` and 'Edit Widget…' ask for it and remember it."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el consentimiento del usuario al instalar software que pide permisos. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the user's consent is when installing software that asks for permissions. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "permission"
+   ],
+   "match": {
+    "es": [
+     "consentimiento",
+     "consentir"
+    ],
+    "en": [
+     "consent"
+    ]
+   }
+  },
+  {
+   "id": "sandbox",
+   "name": {
+    "es": "sandbox (cajón de arena)",
+    "en": "sandbox"
+   },
+   "short": {
+    "es": "Una jaula que impide que un programa haga cosas fuera de lo permitido, pase lo que pase. WidgetKit NO es un sandbox: los widgets son código de confianza.",
+    "en": "A cage that stops a program doing things outside what is allowed, whatever happens. WidgetKit is NOT a sandbox: widgets are trusted code."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un sandbox en seguridad informática y por qué un plugin sin sandbox puede acceder a todo. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a sandbox is in computer security and why a plugin without one can reach everything. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "trusted-code",
+    "permission"
+   ],
+   "match": {
+    "es": [
+     "sandbox"
+    ],
+    "en": [
+     "sandbox",
+     "sandboxed"
+    ]
+   }
+  },
+  {
+   "id": "trusted-code",
+   "name": {
+    "es": "código de confianza",
+    "en": "trusted code"
+   },
+   "short": {
+    "es": "Código que corre con todos tus privilegios y al que dejas hacer lo que quiera porque confías en su autor. Instalar un widget es como darle la llave de tu casa a alguien.",
+    "en": "Code that runs with all your privileges and that you let do what it wants because you trust its author. Installing a widget is like giving someone your house key."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué significa ejecutar código de confianza frente a código aislado, y por qué solo se instala software de gente de confianza. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what running trusted code versus isolated code means, and why you only install software from people you trust. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "sandbox",
+    "permission"
+   ],
+   "match": {
+    "es": [
+     "c[oó]digo de confianza"
+    ],
+    "en": [
+     "trusted code"
+    ]
+   }
+  },
+  {
+   "id": "network",
+   "name": {
+    "es": "red (internet)",
+    "en": "network (internet)"
+   },
+   "short": {
+    "es": "La conexión con otros ordenadores. Un widget que quiera hablar con un servidor debe declarar el permiso `network`.",
+    "en": "The connection to other computers. A widget that wants to talk to a server must declare the `network` permission."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es la red o internet en términos sencillos y cómo un programa pide datos a un servidor. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the network or the internet is in simple terms and how a program asks a server for data. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "http-request",
+    "web-api"
+   ],
+   "match": {
+    "es": [
+     "internet",
+     "la red"
+    ],
+    "en": [
+     "internet"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "https",
+   "name": {
+    "es": "HTTPS",
+    "en": "HTTPS"
+   },
+   "short": {
+    "es": "La versión segura de la web: la conversación con el servidor va cifrada. WidgetKit solo permite direcciones `https://` (y `http://` a tu propio ordenador para pruebas).",
+    "en": "The secure version of the web: the conversation with the server is encrypted. WidgetKit only allows `https://` addresses (and `http://` to your own computer for tests)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es HTTPS y en qué se diferencia de HTTP, con una analogía de carta cerrada y postal. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what HTTPS is and how it differs from HTTP, with a sealed-letter versus postcard analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "http-request"
+   ],
+   "match": {
+    "es": [
+     "HTTPS"
+    ],
+    "en": [
+     "HTTPS"
+    ]
+   }
+  },
+  {
+   "id": "http-request",
+   "name": {
+    "es": "petición HTTP",
+    "en": "HTTP request"
+   },
+   "short": {
+    "es": "Preguntarle algo a un servidor web con una dirección y recibir su respuesta. `host.http.get(url)` hace una petición GET.",
+    "en": "Asking a web server something with an address and getting its answer. `host.http.get(url)` makes a GET request."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una petición HTTP GET y qué contiene la respuesta (código de estado, cuerpo), para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an HTTP GET request is and what the response contains (status code, body), for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "web-api",
+    "network",
+    "https"
+   ],
+   "match": {
+    "es": [
+     "petici[oó]n(es)? HTTP",
+     "peticiones?"
+    ],
+    "en": [
+     "HTTP requests?",
+     "requests?"
+    ]
+   }
+  },
+  {
+   "id": "web-api",
+   "name": {
+    "es": "API web",
+    "en": "web API"
+   },
+   "short": {
+    "es": "Una 'ventanilla' de un servidor: le haces una pregunta con una dirección y te responde con datos, normalmente en JSON.",
+    "en": "A server's 'service window': you ask it a question with an address and it answers with data, usually JSON."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una API web (REST) y cómo se pide información a un servicio como la del tiempo, para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a web (REST) API is and how you ask a service such as a weather service for information, for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "http-request",
+    "json",
+    "network"
+   ],
+   "match": {
+    "es": [
+     "API web",
+     "APIs? web"
+    ],
+    "en": [
+     "web APIs?"
+    ]
+   }
+  },
+  {
+   "id": "server",
+   "name": {
+    "es": "servidor",
+    "en": "server"
+   },
+   "short": {
+    "es": "Un ordenador (o programa) que está siempre disponible para contestar a las peticiones de otros.",
+    "en": "A computer (or program) that is always available to answer other people's requests."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un servidor en informática y cómo contesta a lo que le pide un cliente. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a server is in computing and how it answers what a client asks. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "web-api"
+   ],
+   "match": {
+    "es": [
+     "servidor(es)?"
+    ],
+    "en": [
+     "servers?"
+    ]
+   }
+  },
+  {
+   "id": "command",
+   "name": {
+    "es": "comando",
+    "en": "command"
+   },
+   "short": {
+    "es": "Una orden que le das a un programa o al sistema escribiendo en la terminal, como `pulsar-widget validate .`.",
+    "en": "An instruction you give to a program or the system by typing in the terminal, like `pulsar-widget validate .`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un comando en la terminal de Linux y cómo se escribe, con ejemplos muy básicos. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a command in the Linux terminal is and how you type one, with very basic examples. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "terminal",
+    "cli",
+    "argv"
+   ],
+   "match": {
+    "es": [
+     "comandos?"
+    ],
+    "en": [
+     "commands?"
+    ]
+   }
+  },
+  {
+   "id": "process",
+   "name": {
+    "es": "proceso",
+    "en": "process"
+   },
+   "short": {
+    "es": "Un programa mientras se está ejecutando. `host.exec` arranca un proceso nuevo, espera a que acabe y te da lo que escribió.",
+    "en": "A program while it is running. `host.exec` starts a new process, waits for it to finish and gives you what it wrote."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un proceso en un sistema operativo y cómo un programa arranca otro programa. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a process is in an operating system and how one program starts another. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "command",
+    "stdout",
+    "exit-status"
+   ],
+   "match": {
+    "es": [
+     "procesos?"
+    ],
+    "en": [
+     "process(es)?"
+    ]
+   }
+  },
+  {
+   "id": "argv",
+   "name": {
+    "es": "lista de argumentos (argv)",
+    "en": "argument list (argv)"
+   },
+   "short": {
+    "es": "Un comando escrito como lista: primero el programa y luego sus argumentos, uno por elemento: `['upower','-i',ruta]`. Así nada se interpreta por error.",
+    "en": "A command written as a list: the program first, then its arguments, one per item: `['upower','-i',path]`. That way nothing is interpreted by mistake."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es argv o la lista de argumentos de un comando y por qué es más seguro que construir un texto de shell. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what argv, a command's argument list, is and why it is safer than building a shell string. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "shell",
+    "command"
+   ],
+   "match": {
+    "es": [
+     "argv",
+     "lista de argumentos"
+    ],
+    "en": [
+     "argv",
+     "argument list"
+    ]
+   }
+  },
+  {
+   "id": "shell",
+   "name": {
+    "es": "shell (intérprete de comandos)",
+    "en": "shell (command interpreter)"
+   },
+   "short": {
+    "es": "El programa de la terminal que interpreta lo que escribes. Da un significado especial a `;`, `|` o `$()`, lo que es peligroso si se mezcla con datos del usuario.",
+    "en": "The terminal program that interprets what you type. It gives special meaning to `;`, `|` or `$()`, which is dangerous when mixed with user data."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el shell en Linux (bash) y por qué es peligroso construir comandos juntando texto del usuario (inyección de comandos). Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the shell is on Linux (bash) and why building commands by joining user text is dangerous (command injection). Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "argv",
+    "terminal"
+   ],
+   "match": {
+    "es": [
+     "(?<!GNOME )shell(?!\\s+Toolkit)"
+    ],
+    "en": [
+     "(?<!GNOME )shell(?!\\s+Toolkit)"
+    ]
+   },
+   "nameMatch": false
+  },
+  {
+   "id": "stdout",
+   "name": {
+    "es": "salida estándar (stdout)",
+    "en": "standard output (stdout)"
+   },
+   "short": {
+    "es": "El texto que un programa escribe como resultado. `host.exec` te lo da en `stdout`; los mensajes de error van aparte, en `stderr`.",
+    "en": "The text a program writes as its result. `host.exec` gives it to you in `stdout`; error messages go separately, in `stderr`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué son stdout y stderr en un programa de línea de comandos y para qué sirve cada uno. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what stdout and stderr are in a command-line program and what each is for. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "process",
+    "exit-status"
+   ],
+   "match": {
+    "es": [
+     "stdout",
+     "salida est[aá]ndar"
+    ],
+    "en": [
+     "stdout",
+     "standard output"
+    ]
+   }
+  },
+  {
+   "id": "exit-status",
+   "name": {
+    "es": "código de salida",
+    "en": "exit status"
+   },
+   "short": {
+    "es": "Un número con el que un programa dice cómo le fue al terminar: 0 significa 'todo bien'; cualquier otro, 'algo falló'.",
+    "en": "A number a program gives when it ends to say how it went: 0 means 'all fine'; anything else means 'something failed'."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el código de salida (exit status) de un comando en Linux y por qué 0 significa éxito. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the exit status of a command on Linux is and why 0 means success. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "process",
+    "stdout"
+   ],
+   "match": {
+    "es": [
+     "c[oó]digo(s)? de salida"
+    ],
+    "en": [
+     "exit status",
+     "exit codes?"
+    ]
+   }
+  },
+  {
+   "id": "rate-limit",
+   "name": {
+    "es": "límite de velocidad",
+    "en": "rate limit"
+   },
+   "short": {
+    "es": "Un tope de cuántas veces se puede hacer algo en un tiempo. El host limita, por ejemplo, las notificaciones a 6 por hora.",
+    "en": "A cap on how many times something can be done in a given time. The host limits, for example, notifications to 6 per hour."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un rate limit (límite de frecuencia) en software y por qué existe. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a rate limit is in software and why it exists. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "permission"
+   ],
+   "match": {
+    "es": [
+     "l[ií]mites? de (velocidad|frecuencia)"
+    ],
+    "en": [
+     "rate limits?"
+    ]
+   }
+  },
+  {
+   "id": "linter",
+   "name": {
+    "es": "linter (revisor de código)",
+    "en": "linter"
+   },
+   "short": {
+    "es": "Un programa que lee tu código buscando fallos típicos sin ejecutarlo. `pulsar-widget validate` avisa, por ejemplo, de que usas la red sin haber declarado el permiso.",
+    "en": "A program that reads your code looking for typical mistakes without running it. `pulsar-widget validate` warns, for example, if you use the network without declaring the permission."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un linter en programación y qué tipo de errores detecta. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a linter is in programming and what kinds of mistakes it catches. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "validate"
+   ],
+   "match": {
+    "es": [
+     "linter"
+    ],
+    "en": [
+     "linter"
+    ]
+   }
+  },
+  {
+   "id": "symlink",
+   "name": {
+    "es": "enlace simbólico",
+    "en": "symbolic link (symlink)"
+   },
+   "short": {
+    "es": "Un acceso directo a nivel del sistema de ficheros: un 'fichero' que en realidad apunta a otro sitio. `pulsar-widget link` crea uno hacia tu carpeta.",
+    "en": "A shortcut at the file-system level: a 'file' that really points somewhere else. `pulsar-widget link` makes one to your folder."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un enlace simbólico (symlink) en Linux y en qué se diferencia de copiar un fichero. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a symbolic link (symlink) is on Linux and how it differs from copying a file. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "terminal"
+   ],
+   "match": {
+    "es": [
+     "enlaces? simb[oó]licos?",
+     "symlinks?"
+    ],
+    "en": [
+     "symbolic links?",
+     "symlinks?"
+    ]
+   }
+  },
+  {
+   "id": "gsettings",
+   "name": {
+    "es": "GSettings",
+    "en": "GSettings"
+   },
+   "short": {
+    "es": "El sistema de configuración de GNOME. `pulsar-widget enable` anota ahí qué widgets se muestran.",
+    "en": "GNOME's configuration system. `pulsar-widget enable` records there which widgets are shown."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es GSettings (dconf) en GNOME y cómo guarda la configuración del escritorio. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what GSettings (dconf) is in GNOME and how it stores desktop configuration. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "gnome-shell"
+   ],
+   "match": {
+    "es": [
+     "GSettings"
+    ],
+    "en": [
+     "GSettings"
+    ]
+   }
+  },
+  {
+   "id": "terminal",
+   "name": {
+    "es": "terminal",
+    "en": "terminal"
+   },
+   "short": {
+    "es": "La ventana donde escribes órdenes en vez de hacer clic. Es la forma más rápida de usar herramientas como `pulsar-widget`.",
+    "en": "The window where you type instructions instead of clicking. The fastest way to use tools like `pulsar-widget`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es la terminal o línea de comandos en Linux y cómo empezar a usarla sin miedo. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the terminal or command line is on Linux and how to start using it without fear. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "command",
+    "shell",
+    "cli"
+   ],
+   "match": {
+    "es": [
+     "terminal"
+    ],
+    "en": [
+     "terminal"
+    ]
+   }
+  },
+  {
+   "id": "cli",
+   "name": {
+    "es": "CLI (línea de comandos)",
+    "en": "CLI (command-line tool)"
+   },
+   "short": {
+    "es": "Un programa que se usa escribiendo comandos. `pulsar-widget` es el CLI de WidgetKit: crea, valida, empaqueta e instala widgets.",
+    "en": "A program you use by typing commands. `pulsar-widget` is WidgetKit's CLI: it creates, validates, packs and installs widgets."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una herramienta CLI (interfaz de línea de comandos) y en qué se diferencia de una aplicación con ventanas. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a CLI (command-line interface) tool is and how it differs from an app with windows. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "terminal",
+    "command"
+   ],
+   "match": {
+    "es": [
+     "CLI"
+    ],
+    "en": [
+     "CLI"
+    ]
+   }
+  },
+  {
+   "id": "reverse-dns",
+   "name": {
+    "es": "DNS inverso (para el id)",
+    "en": "reverse DNS (for the id)"
+   },
+   "short": {
+    "es": "Escribir el nombre de un dominio al revés para crear nombres únicos: `es.mundo.reloj` para el dominio `mundo.es`. El id del widget se hace así.",
+    "en": "Writing a domain name backwards to make unique names: `com.example.clock` for the domain `example.com`. The widget id is built like this."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es la notación de dominio inverso (reverse DNS) que usan los identificadores de aplicaciones como com.ejemplo.app. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what reverse-DNS notation is, used for app identifiers like com.example.app. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "manifest"
+   ],
+   "match": {
+    "es": [
+     "DNS inverso"
+    ],
+    "en": [
+     "reverse[- ]DNS"
+    ]
+   }
+  },
+  {
+   "id": "semver",
+   "name": {
+    "es": "versionado semántico",
+    "en": "semantic versioning"
+   },
+   "short": {
+    "es": "Numerar versiones como MAYOR.MENOR.PARCHE (`1.4.2`): el parche arregla, el menor añade, el mayor rompe compatibilidad.",
+    "en": "Numbering versions as MAJOR.MINOR.PATCH (`1.4.2`): patch fixes, minor adds, major breaks compatibility."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el versionado semántico (semver) MAYOR.MENOR.PARCHE y cuándo subir cada número. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what semantic versioning (semver) MAJOR.MINOR.PATCH is and when to bump each number. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "manifest"
+   ],
+   "match": {
+    "es": [
+     "versionado sem[aá]ntico",
+     "semver"
+    ],
+    "en": [
+     "semantic versioning",
+     "semver"
+    ]
+   }
+  },
+  {
+   "id": "spdx",
+   "name": {
+    "es": "identificador SPDX",
+    "en": "SPDX identifier"
+   },
+   "short": {
+    "es": "Un nombre corto y estándar para una licencia (`MIT`, `GPL-3.0-or-later`, `CC0-1.0`), que máquinas y personas entienden igual.",
+    "en": "A short standard name for a licence (`MIT`, `GPL-3.0-or-later`, `CC0-1.0`) that machines and people read the same way."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un identificador de licencia SPDX y por qué se usa en proyectos de software. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what an SPDX licence identifier is and why software projects use it. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "licence"
+   ],
+   "match": {
+    "es": [
+     "SPDX"
+    ],
+    "en": [
+     "SPDX"
+    ]
+   }
+  },
+  {
+   "id": "licence",
+   "name": {
+    "es": "licencia",
+    "en": "licence"
+   },
+   "short": {
+    "es": "El permiso que da el autor para copiar, cambiar y compartir su trabajo, y bajo qué condiciones.",
+    "en": "The permission an author gives to copy, change and share their work, and under which conditions."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una licencia de software y qué diferencias hay entre MIT, GPL y CC0, para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a software licence is and the differences between MIT, GPL and CC0, for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "spdx",
+    "mit-inled-license"
+   ],
+   "match": {
+    "es": [
+     "licencias?"
+    ],
+    "en": [
+     "licen[cs]es?"
+    ]
+   }
+  },
+  {
+   "id": "mit-inled-license",
+   "name": {
+    "es": "licencia MIT-INLED",
+    "en": "MIT-INLED licence"
+   },
+   "short": {
+    "es": "La licencia de Inled Group para este repositorio, de la familia de las licencias permisivas tipo MIT. Los ejemplos y la plantilla son CC0 (dominio público).",
+    "en": "Inled Group's licence for this repository, from the family of permissive MIT-style licences. The examples and the template are CC0 (public domain)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una licencia permisiva como MIT y en qué se diferencia de una licencia de dominio público como CC0. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a permissive licence like MIT is and how it differs from a public-domain licence like CC0. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "licence"
+   ],
+   "match": {
+    "es": [
+     "MIT-INLED"
+    ],
+    "en": [
+     "MIT-INLED"
+    ]
+   }
+  },
+  {
+   "id": "archive",
+   "name": {
+    "es": "archivo comprimido",
+    "en": "archive"
+   },
+   "short": {
+    "es": "Un único fichero que contiene dentro otros ficheros y carpetas, normalmente comprimidos. Un `.pulsarwidget` es uno.",
+    "en": "A single file that holds other files and folders inside it, usually compressed. A `.pulsarwidget` is one."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un archivo comprimido (zip) y para qué sirve empaquetar varios ficheros en uno. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a compressed archive (zip) is and why you bundle several files into one. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "zip",
+    "tarball"
+   ],
+   "match": {
+    "es": [
+     "archivos? comprimidos?",
+     "archivos?"
+    ],
+    "en": [
+     "archives?"
+    ]
+   }
+  },
+  {
+   "id": "zip",
+   "name": {
+    "es": "ZIP",
+    "en": "ZIP"
+   },
+   "short": {
+    "es": "Un formato muy común de archivo comprimido. Un `.pulsarwidget` es un ZIP con otra extensión y reglas más estrictas.",
+    "en": "A very common compressed-archive format. A `.pulsarwidget` is a ZIP with another extension and stricter rules."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el formato ZIP y cómo funciona la compresión de ficheros, para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the ZIP format is and how file compression works, for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "archive"
+   ],
+   "match": {
+    "es": [
+     "ZIP"
+    ],
+    "en": [
+     "ZIP"
+    ]
+   }
+  },
+  {
+   "id": "tarball",
+   "name": {
+    "es": "tarball (.tar.gz)",
+    "en": "tarball (.tar.gz)"
+   },
+   "short": {
+    "es": "Otro tipo de archivo comprimido, típico de Linux: `.tar.gz`. Los paquetes de Arch suelen partir de uno.",
+    "en": "Another kind of compressed archive, typical on Linux: `.tar.gz`. Arch packages usually start from one."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un tarball .tar.gz en Linux y cómo se crea y se abre desde la terminal. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a .tar.gz tarball is on Linux and how to create and open one from the terminal. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "archive"
+   ],
+   "match": {
+    "es": [
+     "tarball",
+     "\\.tar\\.gz"
+    ],
+    "en": [
+     "tarball",
+     "\\.tar\\.gz"
+    ]
+   }
+  },
+  {
+   "id": "zip-slip",
+   "name": {
+    "es": "zip slip",
+    "en": "zip slip"
+   },
+   "short": {
+    "es": "Un ataque con archivos comprimidos cuyos nombres llevan `../` para escribir fuera de su carpeta. `pulsar-widget install` los rechaza.",
+    "en": "An attack using archives whose file names contain `../` to write outside their folder. `pulsar-widget install` rejects them."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el ataque zip slip (path traversal) en archivos comprimidos y cómo se evita. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the zip slip attack (path traversal) is in compressed archives and how it is avoided. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "archive",
+    "zip"
+   ],
+   "match": {
+    "es": [
+     "zip slip"
+    ],
+    "en": [
+     "zip slip"
+    ]
+   }
+  },
+  {
+   "id": "hash",
+   "name": {
+    "es": "hash (huella)",
+    "en": "hash (fingerprint)"
+   },
+   "short": {
+    "es": "Una 'huella dactilar' de un fichero: unos cuantos caracteres que cambian por completo si cambia un solo bit. Sirve para comprobar que no lo han alterado.",
+    "en": "A 'fingerprint' of a file: a few characters that change completely if even one bit changes. Used to check nobody tampered with it."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un hash criptográfico y cómo sirve para comprobar que un fichero no ha cambiado. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a cryptographic hash is and how it is used to check a file has not changed. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "sha256",
+    "digital-signature"
+   ],
+   "match": {
+    "es": [
+     "hash",
+     "huellas?"
+    ],
+    "en": [
+     "hash(es)?",
+     "fingerprints?"
+    ]
+   }
+  },
+  {
+   "id": "sha256",
+   "name": {
+    "es": "SHA-256",
+    "en": "SHA-256"
+   },
+   "short": {
+    "es": "El tipo de hash que usa WidgetKit: 64 caracteres (letras y números) que identifican un fichero. `sha256sum fichero` lo calcula.",
+    "en": "The kind of hash WidgetKit uses: 64 characters (letters and digits) that identify a file. `sha256sum file` calculates it."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es SHA-256 y cómo se calcula con sha256sum en Linux para verificar una descarga. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what SHA-256 is and how you calculate it with sha256sum on Linux to verify a download. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "hash"
+   ],
+   "match": {
+    "es": [
+     "SHA-256",
+     "sha256"
+    ],
+    "en": [
+     "SHA-256",
+     "sha256"
+    ]
+   }
+  },
+  {
+   "id": "digital-signature",
+   "name": {
+    "es": "firma digital",
+    "en": "digital signature"
+   },
+   "short": {
+    "es": "Una prueba matemática de quién publicó algo y de que no ha cambiado. Se firma con la clave privada y se comprueba con la pública.",
+    "en": "A mathematical proof of who published something and that it has not changed. You sign with the private key and check with the public one."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una firma digital y cómo demuestra quién publicó un fichero, con una analogía del sello de lacre. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a digital signature is and how it proves who published a file, with a wax-seal analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "public-key",
+    "gpg",
+    "hash"
+   ],
+   "match": {
+    "es": [
+     "firmas? digitales?"
+    ],
+    "en": [
+     "digital signatures?"
+    ]
+   }
+  },
+  {
+   "id": "public-key",
+   "name": {
+    "es": "clave pública y privada",
+    "en": "public and private key"
+   },
+   "short": {
+    "es": "Un par de claves: la privada (secreta, solo tuya) firma, y la pública (que reparte cualquiera) comprueba la firma.",
+    "en": "A pair of keys: the private one (secret, only yours) signs, and the public one (which anyone can hold) checks the signature."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es la criptografía de clave pública (clave pública y privada) explicada con una analogía sencilla. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what public-key cryptography (public and private keys) is, explained with a simple analogy. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "digital-signature",
+    "gpg"
+   ],
+   "match": {
+    "es": [
+     "clave p[uú]blica",
+     "claves p[uú]blicas"
+    ],
+    "en": [
+     "public key",
+     "private key"
+    ]
+   }
+  },
+  {
+   "id": "gpg",
+   "name": {
+    "es": "gpg",
+    "en": "gpg"
+   },
+   "short": {
+    "es": "Un programa muy extendido en Linux para crear claves y firmar o cifrar ficheros. `pulsar-widget pack --sign gpg` lo usa.",
+    "en": "A widespread Linux program to create keys and sign or encrypt files. `pulsar-widget pack --sign gpg` uses it."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es GPG (GnuPG) y cómo se firma un fichero con una clave, paso a paso para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what GPG (GnuPG) is and how you sign a file with a key, step by step for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "digital-signature",
+    "public-key"
+   ],
+   "match": {
+    "es": [
+     "gpg"
+    ],
+    "en": [
+     "gpg"
+    ]
+   }
+  },
+  {
+   "id": "minisign",
+   "name": {
+    "es": "minisign",
+    "en": "minisign"
+   },
+   "short": {
+    "es": "Una herramienta pequeña y sencilla para firmar ficheros con claves. WidgetKit la admite, pero esa ruta no se ha podido probar en la máquina de desarrollo.",
+    "en": "A small, simple tool to sign files with keys. WidgetKit supports it, but that path could not be tested on the development machine."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es minisign y en qué se diferencia de gpg para firmar ficheros. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what minisign is and how it differs from gpg for signing files. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "digital-signature",
+    "gpg"
+   ],
+   "match": {
+    "es": [
+     "minisign"
+    ],
+    "en": [
+     "minisign"
+    ]
+   }
+  },
+  {
+   "id": "catalogue",
+   "name": {
+    "es": "catálogo",
+    "en": "catalogue"
+   },
+   "short": {
+    "es": "Un fichero `index.json` en una web que lista widgets, dónde descargarlos y su hash. No hay tienda central: cualquiera puede alojar uno.",
+    "en": "An `index.json` file on a website that lists widgets, where to download them and their hash. There is no central store: anyone can host one."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un catálogo o índice de paquetes (como un repositorio) y cómo un programa lo usa para instalar software. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a package catalogue or index (like a repository) is and how a program uses it to install software. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "json",
+    "sha256"
+   ],
+   "match": {
+    "es": [
+     "cat[aá]logos?"
+    ],
+    "en": [
+     "catalogues?",
+     "catalogs?"
+    ]
+   }
+  },
+  {
+   "id": "package-manager",
+   "name": {
+    "es": "gestor de paquetes",
+    "en": "package manager"
+   },
+   "short": {
+    "es": "El programa que instala, actualiza y quita software de todo el sistema, comprobando sus firmas: `pacman` en Arch, `apt` en Debian.",
+    "en": "The program that installs, updates and removes software across the whole system, checking its signatures: `pacman` on Arch, `apt` on Debian."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un gestor de paquetes en Linux (pacman, apt) y por qué es mejor que descargar instaladores sueltos. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a package manager on Linux (pacman, apt) is and why it beats downloading loose installers. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "pacman",
+    "pkgbuild"
+   ],
+   "match": {
+    "es": [
+     "gestor(es)? de paquetes"
+    ],
+    "en": [
+     "package managers?"
+    ]
+   }
+  },
+  {
+   "id": "pacman",
+   "name": {
+    "es": "pacman / Arch Linux",
+    "en": "pacman / Arch Linux"
+   },
+   "short": {
+    "es": "El gestor de paquetes de Arch Linux. Se usa como `pacman -S nombre` para instalar.",
+    "en": "Arch Linux's package manager. You use it like `pacman -S name` to install."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es pacman en Arch Linux y cómo se instala un paquete con pacman -S. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what pacman is on Arch Linux and how you install a package with pacman -S. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "package-manager",
+    "pkgbuild"
+   ],
+   "match": {
+    "es": [
+     "pacman",
+     "Arch Linux",
+     "Arch"
+    ],
+    "en": [
+     "pacman",
+     "Arch Linux",
+     "Arch"
+    ]
+   }
+  },
+  {
+   "id": "pkgbuild",
+   "name": {
+    "es": "PKGBUILD",
+    "en": "PKGBUILD"
+   },
+   "short": {
+    "es": "La receta de un paquete de Arch: nombre, versión, de dónde sale el código y cómo se instala. `makepkg` la lee para construir el paquete.",
+    "en": "An Arch package's recipe: name, version, where the code comes from and how to install it. `makepkg` reads it to build the package."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un PKGBUILD en Arch Linux y qué contiene, con un ejemplo sencillo y comentado. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a PKGBUILD is on Arch Linux and what it contains, with a simple commented example. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "pacman",
+    "package-manager"
+   ],
+   "match": {
+    "es": [
+     "PKGBUILD"
+    ],
+    "en": [
+     "PKGBUILD"
+    ]
+   }
+  },
+  {
+   "id": "debian",
+   "name": {
+    "es": "Debian / paquete .deb",
+    "en": "Debian / .deb package"
+   },
+   "short": {
+    "es": "Una familia de distribuciones Linux (Debian, Ubuntu…) que instala paquetes `.deb` con `apt`. El fichero `DEBIAN/control` es la ficha del paquete.",
+    "en": "A family of Linux distributions (Debian, Ubuntu…) that installs `.deb` packages with `apt`. The `DEBIAN/control` file is the package's data sheet."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un paquete .deb en Debian y Ubuntu y qué contiene el fichero control. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a .deb package on Debian and Ubuntu is and what the control file contains. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "package-manager"
+   ],
+   "match": {
+    "es": [
+     "Debian",
+     "\\.deb"
+    ],
+    "en": [
+     "Debian",
+     "\\.deb"
+    ]
+   }
+  },
+  {
+   "id": "dependency",
+   "name": {
+    "es": "dependencia",
+    "en": "dependency"
+   },
+   "short": {
+    "es": "Algo que un programa necesita para funcionar: otra biblioteca o un programa que debe estar instalado (como `upower` para el widget de batería).",
+    "en": "Something a program needs to work: another library or a program that must be installed (like `upower` for the battery widget)."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es una dependencia en software y qué diferencia hay entre dependencia obligatoria y opcional. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a dependency is in software and the difference between a required and an optional one. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "package-manager"
+   ],
+   "match": {
+    "es": [
+     "dependencias?"
+    ],
+    "en": [
+     "dependenc(y|ies)"
+    ]
+   }
+  },
+  {
+   "id": "widget-folder",
+   "name": {
+    "es": "carpeta del widget",
+    "en": "widget folder"
+   },
+   "short": {
+    "es": "El paquete en su forma más simple: una carpeta con `widget.json`, `widget.js` y, si quieres, icono, licencia y traducciones. Su nombre es el id del widget.",
+    "en": "The package in its simplest form: a folder with `widget.json`, `widget.js` and, optionally, an icon, a licence and translations. Its name is the widget's id."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un paquete o plugin como carpeta con un manifiesto y un fichero de código. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a package or plugin as a folder with a manifest and a code file is. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "manifest",
+    "module"
+   ],
+   "match": {
+    "es": [
+     "carpeta del widget"
+    ],
+    "en": [
+     "widget folder"
+    ]
+   }
+  },
+  {
+   "id": "open-source",
+   "name": {
+    "es": "código abierto",
+    "en": "open source"
+   },
+   "short": {
+    "es": "Software cuyo código puede leer, copiar y mejorar cualquiera, con una licencia que lo permite.",
+    "en": "Software whose code anyone can read, copy and improve, under a licence that allows it."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es el software de código abierto y por qué es importante, explicado a un principiante. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what open-source software is and why it matters, explained to a beginner. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "licence"
+   ],
+   "match": {
+    "es": [
+     "c[oó]digo abierto",
+     "open source"
+    ],
+    "en": [
+     "open[- ]source"
+    ]
+   }
+  },
+  {
+   "id": "repository",
+   "name": {
+    "es": "repositorio",
+    "en": "repository"
+   },
+   "short": {
+    "es": "Un lugar (normalmente con git) donde se guarda un proyecto y todo su historial de cambios.",
+    "en": "A place (usually with git) where a project and its entire history of changes are kept."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un repositorio git y para qué sirve, para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a git repository is and what it is for, for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "open-source"
+   ],
+   "match": {
+    "es": [
+     "repositorios?"
+    ],
+    "en": [
+     "repositor(y|ies)"
+    ]
+   }
+  },
+  {
+   "id": "url",
+   "name": {
+    "es": "dirección web (URL)",
+    "en": "web address (URL)"
+   },
+   "short": {
+    "es": "El texto que dice dónde está algo en internet, como `https://api.open-meteo.com/v1/forecast?latitude=40`.",
+    "en": "The text that says where something is on the internet, like `https://api.open-meteo.com/v1/forecast?latitude=40`."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué partes tiene una URL (protocolo, servidor, ruta, parámetros) explicado para principiantes. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what the parts of a URL are (protocol, server, path, parameters), explained for beginners. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "http-request",
+    "server"
+   ],
+   "match": {
+    "es": [
+     "URLs?",
+     "direcci[oó]n(es)? web"
+    ],
+    "en": [
+     "URLs?",
+     "web address(es)?"
+    ]
+   }
+  },
+  {
+   "id": "bug",
+   "name": {
+    "es": "bug (fallo)",
+    "en": "bug"
+   },
+   "short": {
+    "es": "Un fallo en el código que hace que el programa se comporte de forma distinta a lo esperado.",
+    "en": "A mistake in the code that makes a program behave differently from what you expected."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante qué es un bug de software, por qué se llama así y cómo se busca y se arregla (depurar). Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner what a software bug is, why it is called that and how you find and fix it (debugging). Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "error",
+    "log"
+   ],
+   "match": {
+    "es": [
+     "bugs?"
+    ],
+    "en": [
+     "bugs?"
+    ]
+   }
+  },
+  {
+   "id": "gjs-test",
+   "name": {
+    "es": "prueba con gjs",
+    "en": "test with gjs"
+   },
+   "short": {
+    "es": "Ejecutar un script con el programa `gjs` para probar la lógica de un widget sin abrir el escritorio.",
+    "en": "Running a script with the `gjs` program to test a widget's logic without opening the desktop."
+   },
+   "prompt": {
+    "es": "Explícame como a un principiante cómo se prueba código JavaScript de GNOME con gjs desde la terminal, sin abrir el escritorio. Usa una analogía de la vida cotidiana y un ejemplo muy sencillo, y no des nada por sabido.",
+    "en": "Explain to me like I'm a beginner how GNOME JavaScript code is tested with gjs from the terminal, without opening the desktop. Use an everyday analogy and a very simple example, and don't assume I know anything."
+   },
+   "see_also": [
+    "gjs",
+    "unit-test"
+   ],
+   "match": {
+    "es": [
+     "pruebas? con gjs"
+    ],
+    "en": [
+     "tests? with gjs"
+    ]
+   }
+  }
+ ]
+}

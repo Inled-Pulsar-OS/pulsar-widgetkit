@@ -1,0 +1,20 @@
+{
+  "apiVersion": 2,
+  "id": "org.example.greeting",
+  "name": { "en": "Greeting", "es": "Saludo" },
+  "description": {
+    "en": "Says good morning, good afternoon or good night depending on the hour.",
+    "es": "Dice buenos días, buenas tardes o buenas noches según la hora."
+  },
+  "version": "1.0.0",
+  "author": "Inled Group",
+  "license": "CC0-1.0",
+  "entry": "widget.js",
+  "hosts": {
+    "desktop": { "size": [220, 120] },
+    "nc": { "size": "half" }
+  },
+  "category": "clock",
+  "refreshInterval": 60,
+  "permissions": []
+}

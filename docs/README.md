@@ -1,26 +1,42 @@
-# Pulsar WidgetKit
+# Pulsar WidgetKit documentation
 
-WidgetKit is how you write a widget for Pulsar OS. A widget is a folder with a manifest (`widget.json`) and a
-JavaScript module. It shows up on the desktop and in the Notification Centre, next to the built-in widgets, and users
-install it with one command.
+[WidgetKit](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20widget%20toolkit%20is%20%28Pulsar%20OS%20WidgetKit%29%20and%20what%20problem%20it%20solves.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[widgetkit|WidgetKit]]--> is how you write a [widget](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20desktop%20widget%20is%20and%20what%20it%20is%20for%2C%20with%20examples%20like%20a%20clock%20or%20the%20weather.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[widget|widget]]--> for [Pulsar OS](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20Linux%20operating%20system%20with%20a%20GNOME%20desktop%20is%2C%20explained%20without%20jargon.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[pulsar-os|Pulsar OS]]-->. A widget is a folder with a [manifest](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20JSON%20manifest%20is%20and%20what%20it%20is%20for%20in%20an%20application%20or%20plugin.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[manifest|manifest]]--> (`widget.json`) and a [JavaScript](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20JavaScript%20is%20and%20what%20it%20is%20for%2C%20explained%20for%20someone%20who%20has%20never%20programmed.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[javascript|JavaScript]]--> [module](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20module%20is%20in%20JavaScript%20%28import%20and%20export%29%2C%20with%20a%20simple%20analogy.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[module|module]]-->. It shows up on the [desktop](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20the%20desktop%20of%20an%20operating%20system%20is%20and%20what%20it%20is%20made%20of%2C%20with%20a%20GNOME%20example.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[desktop|desktop]]--> and in the Notification Centre, next to the built-in widgets, and users install it with one [command](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20command%20in%20the%20Linux%20terminal%20is%20and%20how%20you%20type%20one%2C%20with%20very%20basic%20examples.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[command|command]]-->.
 
 Status of this documentation: **API 2.0**. Every page says plainly what is implemented and what is roadmap.
 
-## Start here
+## Two ways to read
+
+**New to this? Start with the learning path.** It assumes nothing: every technical word is explained the first time it appears and links to a glossary entry (and to an AI explanation for beginners). It is available in two languages.
+
+| | English | Español |
+|---|---|---|
+| Start here | [Learning path](en/README.md) | [Ruta de aprendizaje](es/README.md) |
+| 1. What is a widget? | [en/01-start-here.md](en/01-start-here.md) | [es/01-start-here.md](es/01-start-here.md) |
+| 2. Your first widget, step by step | [en/02-first-widget.md](en/02-first-widget.md) | [es/02-first-widget.md](es/02-first-widget.md) |
+| 3. Learn by building (8 working examples) | [en/projects/README.md](en/projects/README.md) | [es/projects/README.md](es/projects/README.md) |
+| 4. Concepts explained | [en/concepts/lifecycle.md](en/concepts/lifecycle.md) | [es/concepts/lifecycle.md](es/concepts/lifecycle.md) |
+| 5. Publish and distribute | [en/publish/package.md](en/publish/package.md) | [es/publish/package.md](es/publish/package.md) |
+| 6. Reference | [en/reference.md](en/reference.md) | [es/reference.md](es/reference.md) |
+| 7. FAQ and common [errors](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20an%20error%20or%20exception%20is%20in%20programming%20and%20how%20to%20read%20an%20error%20message%2C%20for%20beginners.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[error|errors]]--> | [en/faq.md](en/faq.md) | [es/faq.md](es/faq.md) |
+| Glossary | [en/glossary.md](en/glossary.md) | [es/glossary.md](es/glossary.md) |
+
+**Know the basics and want the exact facts?** Use the reference pages below. They are in English, and the first time a technical word appears on a page it links to the glossary.
 
 | You want to… | Read |
 |---|---|
-| Build and run your first widget (10 minutes, with the CLI) | [tutorial.md](tutorial.md) |
+| Build and run your first widget (the short, original version) | [tutorial.md](tutorial.md) |
 | Know every field of `widget.json` | [manifest.md](manifest.md) |
-| Know what the `host` object gives your code | [host-api.md](host-api.md) |
+| Know what the `host` [object](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20an%20object%20is%20in%20JavaScript%2C%20with%20a%20form%20or%20index-card%20analogy.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[object|object]]--> gives your code | [host-api.md](host-api.md) |
 | Let users configure the widget | [settings.md](settings.md) |
-| Understand permissions, consent and what is NOT protected | [permissions.md](permissions.md) |
-| Publish, install from a catalogue, build packages | [distribution.md](distribution.md) and [packaging.md](packaging.md) |
+| Understand [permissions](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20permission%20is%20in%20an%20app%20or%20plugin%20and%20what%20declaring%20permissions%20and%20asking%20for%20consent%20means.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[permission|permissions]]-->, [consent](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20the%20user%27s%20consent%20is%20when%20installing%20software%20that%20asks%20for%20permissions.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[consent|consent]]--> and what is NOT protected | [permissions.md](permissions.md) |
+| Publish, install from a [catalogue](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20package%20catalogue%20or%20index%20%28like%20a%20repository%29%20is%20and%20how%20a%20program%20uses%20it%20to%20install%20software.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[catalogue|catalogue]]-->, build packages | [distribution.md](distribution.md) and [packaging.md](packaging.md) |
 | Move a v1 widget to v2 | [migration.md](migration.md) |
-| Check something in a precise, normative form | [spec-v2.md](spec-v2.md) |
+| Check something in a precise, normative form | [spec-v2.md](spec-v2.md) (the specification: when pages disagree, this one wins) |
 | Verify the parts that need a real desktop | [testing.md](testing.md) |
 | Quick answers | [faq.md](faq.md) |
 | What changed | [changelog.md](changelog.md) |
+
+The eight example widgets live in [`examples/`](../examples) and are checked by `examples/check.sh`. The widget template is [`templates/hello-widget`](../templates/hello-widget).
 
 ## The pieces
 
@@ -32,34 +48,33 @@ widget folder  --pulsar-widget pack-->  org.example.hello-1.0.0.pulsarwidget  (+
 ~/.local/share/pulsar-widgets/<id>/     <-- read by the host inside GNOME Shell (desktop + Notification Centre)
 ```
 
-* The **host** (Liquid Glass for the desktop, the Notification Centre) draws the card and runs your module.
-* The **CLI** `pulsar-widget` (package `pulsar-widgetkit`, plain Python 3, no dependencies) creates, validates, packs,
-  installs and updates widgets.
+* The **[host](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20%27host%27%20means%20in%20programming%2C%20as%20a%20program%20that%20runs%20other%20people%27s%20code%20%28plugins%29.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[host|host]]-->** (Liquid Glass for the desktop, the Notification Centre) draws the card and runs your module.
+* The **[CLI](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20CLI%20%28command-line%20interface%29%20tool%20is%20and%20how%20it%20differs%20from%20an%20app%20with%20windows.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[cli|CLI]]-->** `pulsar-widget` (package `pulsar-widgetkit`, plain Python 3, no [dependencies](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20dependency%20is%20in%20software%20and%20the%20difference%20between%20a%20required%20and%20an%20optional%20one.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[dependency|dependencies]]-->) creates, validates, packs, installs and updates widgets.
 * A **catalogue** is a static `index.json` anyone can host. There is no central store.
-* Manifest schemas: [`schema/widget.schema.json`](../schema/widget.schema.json) and
-  [`schema/index.schema.json`](../schema/index.schema.json).
-* Template to copy: [`templates/hello-widget`](../templates/hello-widget). Real widget:
-  [`pulsar-widget-codexbar`](https://github.com/Inled-Pulsar-OS/PKG/tree/main/pulsar-widget-codexbar).
+* Manifest [schemas](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20JSON%20Schema%20is%20and%20why%20you%20validate%20a%20JSON%20file%20with%20it.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[schema|schemas]]-->: [`schema/widget.schema.json`](../schema/widget.schema.json) and [`schema/index.schema.json`](../schema/index.schema.json).
+* Template to copy: [`templates/hello-widget`](../templates/hello-widget). Real widget: [`pulsar-widget-codexbar`](https://github.com/Inled-Pulsar-OS/PKG/tree/main/pulsar-widget-codexbar).
 
 ## What this is not
 
-Widgets are **trusted code** running inside the desktop shell with the user's privileges. Permissions are declared,
-shown and partly enforced on the host API, but there is **no sandbox**. Read [permissions.md](permissions.md) before you
-install or publish anything.
+Widgets are **[trusted code](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20running%20trusted%20code%20versus%20isolated%20code%20means%2C%20and%20why%20you%20only%20install%20software%20from%20people%20you%20trust.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[trusted-code|trusted code]]-->** running inside the desktop [shell](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20the%20shell%20is%20on%20Linux%20%28bash%29%20and%20why%20building%20commands%20by%20joining%20user%20text%20is%20dangerous%20%28command%20injection%29.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[shell|shell]]--> with the user's privileges. Permissions are declared, shown and partly enforced on the host API, but there is **no [sandbox](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20sandbox%20is%20in%20computer%20security%20and%20why%20a%20plugin%20without%20one%20can%20reach%20everything.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[sandbox|sandbox]]-->**. Read [permissions.md](permissions.md) before you install or publish anything.
+
+## Maintaining the documentation
+
+* Every technical word is a **glossary term** in [`glossary/terms.json`](glossary/terms.json) (Spanish and English name, short definition and the beginner prompt that the "ask the AI" link sends to Google AI Mode). In a page you write `[[term]]` or `[[term|text]]`.
+* `python3 tools/docs_glossary.py all --glossary docs/glossary/terms.json --docs-dir docs` expands the marks into links (first use per page), rewrites the glossary pages, and is safe to run again. `... check` verifies that every mark exists, that no term is orphaned and that every link decodes back to its prompt. `tools/docs_autolink.py` suggests marks for unlinked words.
+* `python3 tools/docs_check.py .` checks the rest: that code shown in the guide is the code of the real examples, that the commands and options shown exist, that links resolve, and that Spanish and English match.
+* All of it runs from `python3 -m unittest discover -s tests` and `examples/check.sh`.
 
 ## Credits
 
-* Liquid Glass is a Pulsar OS port based on the open-source *Liquid Glass* GNOME Shell extension by Ryosuke Watanabe
-  (MIT licence); see the `LICENSE` and `NOTICE` files of the Pulsar-Liquid-Glass repository for its terms and the font credits.
-  This repository (specification, schemas, template, `pulsar-widget`) is under MIT-INLED: see `LICENSE`.
+* Liquid Glass is a Pulsar OS port based on the [open-source](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20open-source%20software%20is%20and%20why%20it%20matters%2C%20explained%20to%20a%20beginner.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[open-source|open-source]]--> *Liquid Glass* [GNOME Shell extension](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20GNOME%20Shell%20extension%20is%20and%20how%20it%20is%20like%20a%20widget.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[extension|GNOME Shell extension]]--> by Ryosuke Watanabe (MIT [licence](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20software%20licence%20is%20and%20the%20differences%20between%20MIT%2C%20GPL%20and%20CC0%2C%20for%20beginners.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[licence|licence]]-->); see the `LICENSE` and `NOTICE` files of the Pulsar-Liquid-Glass [repository](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20git%20repository%20is%20and%20what%20it%20is%20for%2C%20for%20beginners.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[repository|repository]]--> for its terms and the font credits. This repository (specification, schemas, template, `pulsar-widget`, documentation) is under [MIT-INLED](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20permissive%20licence%20like%20MIT%20is%20and%20how%20it%20differs%20from%20a%20public-domain%20licence%20like%20CC0.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[mit-inled-license|MIT-INLED]]-->: see `LICENSE`. The template and the examples are CC0.
 * The WidgetKit design (manifest, host API, consent, CLI, catalogue) was written for Pulsar OS by Inled Group.
-* JSON Schema is the draft 2020-12 standard; the CLI ships a tiny validator for the subset it needs
-  (`jsonschema_lite.py`) so it needs no third-party package.
-* Archive hardening follows the well-known zip-slip and decompression-bomb advice (OWASP, CWE-22, CWE-409).
+* [JSON](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20the%20JSON%20format%20is%20and%20how%20it%20is%20written%2C%20for%20someone%20who%20has%20never%20programmed.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[json|JSON]]--> Schema is the draft 2020-12 standard; the CLI ships a tiny validator for the subset it needs (`jsonschema_lite.py`) so it needs no third-party package.
+* [Archive](https://www.google.com/search?udm=50&q=Explain%20to%20me%20like%20I%27m%20a%20beginner%20what%20a%20compressed%20archive%20%28zip%29%20is%20and%20why%20you%20bundle%20several%20files%20into%20one.%20Use%20an%20everyday%20analogy%20and%20a%20very%20simple%20example%2C%20and%20don%27t%20assume%20I%20know%20anything. "Explain it with Google's AI (AI Mode)")<!--[[archive|Archive]]--> hardening follows the well-known zip-slip and decompression-bomb advice (OWASP, CWE-22, CWE-409).
+* The temperature example uses [Open-Meteo](https://open-meteo.com/) (data under CC BY 4.0).
 * The widgets you install keep their own authors and licences; the CLI shows them before installing.
+* The glossary links open Google AI Mode with a ready-made question. That service belongs to Google and is not part of this project; the `udm=50` parameter that opens it is not documented by Google and may change.
 
 Writing a normal application instead? See the `pulsar-uikit` repository (`docs/`).
 
-This repository is the source of truth for the specification, the schemas, the template, the conformance fixtures and
-the `pulsar-widget` CLI. The host that runs widgets lives in Pulsar-Liquid-Glass (desktop) and Pulsar-Notification-Center,
-which keep vendored copies of the schemas and fixtures (`scripts/export-to-liquid-glass.sh`).
+This repository is the source of truth for the specification, the schemas, the template, the conformance fixtures, the documentation and the `pulsar-widget` CLI. The host that runs widgets lives in Pulsar-Liquid-Glass (desktop) and Pulsar-Notification-Center, which keep vendored copies of the schemas and fixtures (`scripts/export-to-liquid-glass.sh`).
