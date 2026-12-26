@@ -66,7 +66,7 @@ def validate_folder(folder: str | Path, *, strict: bool = False, expect_id: str 
             line = f"schema: {e['path'] or '(root)'}: {e['message']}"
             (rep.errors if strict else rep.warnings).append(line)
     if res["apiVersion"] == 1:
-        rep.warnings.append("legacy manifest (spec 1): works, but has no settings, no semantic version and no permission semantics; migrate to apiVersion 2 (docs/widgetkit/migration.md)")
+        rep.warnings.append("legacy manifest (spec 1): works, but has no settings, no semantic version and no permission semantics; migrate to apiVersion 2 (docs/migration.md)")
     # files
     try:
         files = archive.collect_tree(folder)

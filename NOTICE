@@ -13,6 +13,6 @@ Template
 
 Origin
   The specification, schemas, template and conformance fixtures were authored in the Pulsar-Liquid-Glass repository
-  (docs/widgetkit/, schema/, templates/hello-widget/, tests/widgetkit/conformance/) and moved here with their history.
+  (docs/widgetkit/ -> docs/, schema/, templates/hello-widget/, tests/widgetkit/conformance/) and moved here with their history.
   Pulsar-Liquid-Glass is a port based on the MIT-licensed Liquid Glass GNOME Shell extension (Ryosuke Watanabe); no
   code from it is in this repository.

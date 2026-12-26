@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: LicenseRef-MIT-INLED
-"""Catalogues: a static index.json (docs/widgetkit/distribution.md) that maps widget ids to downloadable,
+"""Catalogues: a static index.json (docs/distribution.md) that maps widget ids to downloadable,
 hash-pinned .pulsarwidget files."""
 
 from __future__ import annotations
